@@ -1,0 +1,96 @@
+src/main/runtime/rpc/methods/structured-sessions/conversation/structured-agent-session-reveal.ts
+  s_82d16862d4800e::t_a8a7616301c715 4
+  s_98fb616be2ad74::t_21fd1c6f7f69f6 5-9,38-41,47-63,73-79,83,109-110
+docs/reference/plugin-host-api.md
+  s_f7178fc86e5f1f::t_3873b6c73ef10a 36,229,232
+resources/plugins/types/orca-host.d.ts
+  s_f7178fc86e5f1f::t_a3e5584745c836 163,166
+skill-guides/orca-plugin-authoring/references/host-api.md
+  s_885a553f90a584::t_17cfdff5f4f3f6 116-117
+src/cli/skills/bundled-skill-guides.ts
+  s_885a553f90a584::t_306f43770d2b5a 3831-3832
+src/main/plugins/view/plugin-chat-open-admission.ts
+  s_f7178fc86e5f1f::t_c4cfba85fe1ce1 4-5,57-62
+src/main/plugins/workers/host-api/plugin-host-workspace-list.ts
+  s_f7178fc86e5f1f::t_242140d956691e 10-11,64,71,175,177,220-228,237
+src/main/runtime/rpc/callers/teammate-method-classes.json
+  s_82d16862d4800e::t_7490d0c733d1bb 12,1442
+src/main/runtime/rpc/methods/structured-sessions/conversation/structured-agent-session-reveal-scope.ts
+  s_885a553f90a584::t_f42621ebaf1276 1-4,9-11,13-37,41-59,62-83,85-87,91,94-107,110-112
+src/main/runtime/session-tabs/chat/structured-session-workspace-scope.ts
+  s_98fb616be2ad74::t_a27b8e122a550c 76
+src/renderer/src/components/plugins/view/plugin-chat-open-intent.ts
+  s_f7178fc86e5f1f::t_013127c7c8cab8 3-14,18,20-29
+src/renderer/src/components/plugins/view/plugin-chat-recovery.ts
+  s_885a553f90a584::t_e7a560bfe8d754 1-71
+src/renderer/src/components/plugins/view/plugin-chat-workspace.ts
+  s_f7178fc86e5f1f::t_2ebf85e41d72e6 2-6,27-29,33-38
+src/renderer/src/components/plugins/view/plugin-view-chat-open-operation.ts
+  s_be2fad66febeeb::t_52893839a99f2f 21,29,114-116,164-165,175,177-178,180-184,187-206
+src/renderer/src/components/plugins/view/plugin-view-chat-open.test.ts
+  s_f7178fc86e5f1f::t_0084c9467d7b27 13-27,83-87,89-103
+src/renderer/src/runtime/web-session-tabs-sync/snapshots/inventory-patch.ts
+  s_f7178fc86e5f1f::t_eb402b763e7352 1-15
+src/renderer/src/runtime/web-session-tabs-sync/snapshots/store-patch.ts
+  s_f7178fc86e5f1f::t_8670c151ffd590 31,218
+src/shared/agent-session/capabilities/structured-agent-session-surface-capabilities.ts
+  s_98fb616be2ad74::t_1077320f60d585 15-16,88
+src/shared/folder-workspaces/folder-workspace-host-id.ts
+  s_f7178fc86e5f1f::t_6c3f9768558ef8 12-16
+src/shared/plugins/workers/plugin-host-api-chat-navigation.ts
+  s_f7178fc86e5f1f::t_25f20763dc6042 50
+src/shared/plugins/workers/plugin-host-api-workspace-methods.ts
+  s_82d16862d4800e::t_83a1c548a7003d 70,72-73,263
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_98fb616be2ad74::t_356f2b3b1aa4c9 1078,1322
+src/shared/rpc-contract/structured-agent-session/structured-agent-session-params.ts
+  s_98fb616be2ad74::t_71b0473c67cc85 42,45-46,51-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1c2b8d6062fa96b3d8039c03ef0f162693a66370",
+  "prompts": {},
+  "sessions": {
+    "s_82d16862d4800e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26076-1b35-7ff3-96bf-21d349ec1eb9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_885a553f90a584": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a259c1-6bc6-7392-b821-8175c74b3d8c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    },
+    "s_98fb616be2ad74": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25fe5-9588-7a21-a640-fb921a18f802",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    },
+    "s_be2fad66febeeb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23f4f-e81d-7b72-8f7c-064bf30ad3fb",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    },
+    "s_f7178fc86e5f1f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a260da-4019-7b03-b5ee-3cabf9d6cc6a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+src/renderer/src/lib/workspace/activation/folder-workspace-activation.ts
+  s_834e5c70f75ea7::t_8eb8e087e6b878 1-146
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9fab54a1b8a00acdbab45ae55960908d3986a960",
+  "prompts": {},
+  "sessions": {
+    "s_834e5c70f75ea7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26596-221f-7c82-8498-f237a9cf1718",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_8eb8e087e6b878": 1
+  }
+}

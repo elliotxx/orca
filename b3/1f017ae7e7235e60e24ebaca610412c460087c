@@ -1,0 +1,135 @@
+src/main/startup/profile-startup/dev-instance-identity.ts
+  s_fc098179f62e66::t_a4d277d96a1127 4-7,62,64-65,72
+src/main/startup/configure-process.ts
+  s_fc098179f62e66::t_138557f3ec7da1 208-210,267
+  s_157d73f09de4b8::t_da18700700b569 1
+src/shared/app-lifecycle/identity/private-mac-distribution.ts
+  s_fc098179f62e66::t_6006108ad2c1cf 5-8
+  s_fc098179f62e66::t_14c8ce8a8421bd 1-2
+  s_fc098179f62e66::t_7e53538e716992 3-4
+src/main/computer/macos-permissions/macos-computer-use-permissions.ts
+  s_fc098179f62e66::t_6006108ad2c1cf 1,289
+src/main/orca-profiles/managed-policy/managed-policy-paths.ts
+  s_fc098179f62e66::t_138557f3ec7da1 21
+  s_157d73f09de4b8::t_c9f0ab8bf356b9 1-4
+src/main/uninstall/orca-install-identity.ts
+  s_fc098179f62e66::t_9d81ef50ce991e 3,124-126
+src/main/index.ts
+  s_fc098179f62e66::t_138557f3ec7da1 74,180
+src/main/daemon/executable-host/macos/macos-daemon-launchd.ts
+  s_fc098179f62e66::t_a4d277d96a1127 5-8,95-97
+src/main/plugins/workers/parent-process/plugin-worker-env.ts
+  s_fc098179f62e66::t_9d81ef50ce991e 5,61-62,82-85
+config/scripts/desktop-distribution/macos/build-private-mac.sh
+  s_fc098179f62e66::t_99b31947628b98 34-35,38,54-55,66
+  s_fc098179f62e66::t_14c8ce8a8421bd 81-86
+  s_fc098179f62e66::t_6745e1dfe5442e 1-33,36-37,39-53,56-65,67-80,87-92
+src/main/startup/profile-startup/profile-state-recovery-preflight.ts
+  s_fc098179f62e66::t_138557f3ec7da1 115-120
+  s_157d73f09de4b8::t_77efbe53505668 1
+src/main/plugins/workers/parent-process/plugin-worker-env.test.ts
+  s_fc098179f62e66::t_9d81ef50ce991e 112-131
+src/main/updater/lifecycle/updater-status.ts
+  s_fc098179f62e66::t_138557f3ec7da1 91-93
+  s_157d73f09de4b8::t_dcd8c5097b0e8a 1
+config/electron-builder.config.cjs
+  s_fc098179f62e66::t_7e53538e716992 615,629-634
+  s_fc098179f62e66::t_4bf8124b745e2d 180-181,340-342,350-354,923,947
+  s_fc098179f62e66::t_a4d277d96a1127 664-666
+  s_c62f57d02a0fe2::t_2e4ebe77a4283c 924-940,948-951,1132-1141
+src/main/updater/releases/updater-build-selection.ts
+  s_fc098179f62e66::t_138557f3ec7da1 98-100
+  s_157d73f09de4b8::t_0a70fb8dd7ea6b 1
+electron.vite.config.ts
+  s_fc098179f62e66::t_7e53538e716992 64,214-215,237
+src/main/updater/lifecycle/main-window-updater.ts
+  s_fc098179f62e66::t_138557f3ec7da1 145-147
+  s_157d73f09de4b8::t_ccd8d3dbd9407b 1
+src/main/notifications/macos-notification-bundle-id.ts
+  s_fc098179f62e66::t_138557f3ec7da1 9-11
+  s_157d73f09de4b8::t_e19c8ed05d3342 1-4
+config/build-plugins/main-entry-post-banner.ts
+  s_fc098179f62e66::t_7e53538e716992 10,15-16,32
+src/main/daemon/executable-host/macos/macos-daemon-job-label.ts
+  s_fc098179f62e66::t_a4d277d96a1127 3-6,17-18
+src/main/macos-permissions/macos-tcc-prompt-watch.ts
+  s_fc098179f62e66::t_138557f3ec7da1 15-18
+  s_c62f57d02a0fe2::t_a3d8dd4f1a92bb 1-4,19-26
+src/main/updater/lifecycle/updater-scheduling.ts
+  s_fc098179f62e66::t_138557f3ec7da1 86
+  s_157d73f09de4b8::t_aae4526bb5b30a 1
+config/build-plugins/private-mac-profile-banner.ts
+  s_fc098179f62e66::t_a4d277d96a1127 29-31,33-35,37-40
+  s_fc098179f62e66::t_7e53538e716992 1-28,32,36,41-50
+config/scripts/desktop-distribution/macos/README.private.md
+  s_fc098179f62e66::t_99b31947628b98 1-43
+config/scripts/development/setup/install-dev-cli.mjs
+  s_fc098179f62e66::t_9d81ef50ce991e 7-10
+src/main/startup/runtime-startup/main-process-runtime-launch.ts
+  s_fc098179f62e66::t_138557f3ec7da1 85
+  s_157d73f09de4b8::t_60de9dee2601b4 1
+resources/darwin/bin/orca
+  s_fc098179f62e66::t_cedd670fe7be0c 39,43-50,63-64
+  s_fc098179f62e66::t_0e6368af13b224 36-38,40-42,51-62,65-71
+  s_be166db20c10ed::t_0471b86b269f72 72
+src/main/updater/lifecycle/updater-menu-checks.ts
+  s_fc098179f62e66::t_138557f3ec7da1 28
+  s_157d73f09de4b8::t_022574b3628a11 1
+src/main/cli/installation/cli-install-location.ts
+  s_fc098179f62e66::t_138557f3ec7da1 130-132
+  s_157d73f09de4b8::t_433746cd99b89c 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b31f017ae7e7235e60e24ebaca610412c460087c",
+  "prompts": {},
+  "sessions": {
+    "s_157d73f09de4b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26441-014e-77a3-a833-01d92b0a6605",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    },
+    "s_be166db20c10ed": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26410-f5d4-7773-ae9f-2d5f52ff295b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    },
+    "s_c62f57d02a0fe2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24ae6-e462-7c53-b227-67e50dc690a5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    },
+    "s_fc098179f62e66": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26437-1237-71c2-822c-7fbf76950da1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0e6368af13b224": 4,
+    "t_138557f3ec7da1": 4,
+    "t_14c8ce8a8421bd": 4,
+    "t_4bf8124b745e2d": 4,
+    "t_6006108ad2c1cf": 6,
+    "t_6745e1dfe5442e": 4,
+    "t_7e53538e716992": 4,
+    "t_99b31947628b98": 6,
+    "t_9d81ef50ce991e": 5,
+    "t_a4d277d96a1127": 4,
+    "t_bf8e294567378b": 5,
+    "t_cedd670fe7be0c": 5
+  }
+}

@@ -1,0 +1,182 @@
+src/renderer/src/lib/agent-session/structured-agent-session-tab-activation.ts
+  s_82d16862d4800e::t_e5ced291678cfe 89
+  s_82d16862d4800e::t_89d969ff37744c 88
+  s_e3e9a63990850c::t_33b1920afdcba2 42,61-62
+src/main/runtime/rpc/methods/structured-sessions/conversation/structured-agent-session-reveal.ts
+  s_82d16862d4800e::t_a7fde170b09c54 49-51,54,56,91,94-96
+  s_82d16862d4800e::t_2d678cec357752 52-53,55,58-59,85-88,99-100,178-179
+  s_82d16862d4800e::t_8ab6f3b8073f63 48
+  s_82d16862d4800e::t_379e5c6d68baba 57,78-79,84,103,162-163,168
+  s_82d16862d4800e::t_e5ced291678cfe 89,98,101,104-107,172,180,183-185
+  s_82d16862d4800e::t_a8a7616301c715 2-4,92-93,109-110
+  s_98fb616be2ad74::t_95a507d001dc80 1,45-46,77,83,90,108,150-161,177,181-182,217,246-248
+src/renderer/src/runtime/local-structured-session-tabs-sync/inventory-refresh.ts
+  s_82d16862d4800e::t_e5ced291678cfe 91,98-99,101
+src/renderer/src/components/native-chat/NativeChatStructuredSession.tsx
+  s_82d16862d4800e::t_cab45c995c84a9 256
+src/renderer/src/lib/workspace/activation/worktree-activation.ts
+  s_82d16862d4800e::t_00fb791edb43c3 97-98,103-105
+  s_82d16862d4800e::t_cf711675130fde 12-13
+  s_82d16862d4800e::t_834b93348a818b 125,132,139-140,144-146,191,202-204
+  s_e3e9a63990850c::t_d8d50794733dd4 30,38-39,49-51,55-57,68-70,89-91,111-115
+src/renderer/src/lib/agent-session/open/structured-session-restore.ts
+  s_82d16862d4800e::t_89d969ff37744c 30,164
+src/renderer/src/components/tab-group/workspace-model/useTabGroupActivationCommands.ts
+  s_82d16862d4800e::t_cab45c995c84a9 12-16,44-46
+  s_e3e9a63990850c::t_89923ee953376e 47
+src/shared/rpc-contract/structured-agent-session/structured-agent-session-params.ts
+  s_82d16862d4800e::t_2d678cec357752 46-47
+  s_e3e9a63990850c::t_f80347ae9cbbbc 45
+src/main/plugins/view/plugin-view-renderer-relay.ts
+  s_82d16862d4800e::t_0a196f1d38917a 92
+  s_82d16862d4800e::t_cb3931a4c298b0 53
+  s_82d16862d4800e::t_2d678cec357752 13-17,33-35,43-44,49,51-52,63
+  s_82d16862d4800e::t_00fb791edb43c3 19-30
+  s_e3e9a63990850c::t_de290c80ad5fcb 5,11,18,31-32,54,64-74,105-108
+src/renderer/src/components/plugins/view/plugin-view-chat-open.ts
+  s_82d16862d4800e::t_00fb791edb43c3 24-29,39-43,59-63
+  s_82d16862d4800e::t_02b04f721f8766 9-23,32-33,35-36,50-58,64-71
+  s_82d16862d4800e::t_2c6e1fffcf4f36 30-31,34,37-38,44-49,72
+  s_e3e9a63990850c::t_05a9eabff3f023 1-8
+src/renderer/src/lib/workspace/activation/folder-workspace-activation.ts
+  s_82d16862d4800e::t_cf711675130fde 1-77,84-91,93-100,102-106,109-134,140-144,148-151
+  s_82d16862d4800e::t_834b93348a818b 78-83,92,101,107-108,135-139,145-147
+src/renderer/src/components/plugins/view/plugin-chat-workspace.ts
+  s_82d16862d4800e::t_cf711675130fde 1-15,17-20,22,24-54
+  s_82d16862d4800e::t_02b04f721f8766 16,21,23
+src/renderer/src/components/plugins/view/plugin-view-chat-open-operation.ts
+  s_82d16862d4800e::t_89d969ff37744c 145-146
+  s_82d16862d4800e::t_e5ced291678cfe 149
+  s_82d16862d4800e::t_379e5c6d68baba 47
+  s_82d16862d4800e::t_381368a1be6067 40-41,56-96
+  s_82d16862d4800e::t_cab45c995c84a9 30-31,49,97,127,135,167,171,184,187,190,224,230,234-236,239,242,246,254,257,264-281,285,287-288,295
+  s_e3e9a63990850c::t_2bbb5868beeba6 1-29,32-39,42-46,48,50-55,98-126,128-134,136-144,147-148,150-166,168-170,172-183,185-186,188-189,191-223,225-229,231-233,237-238,240-241,243-245,247-253,255-256,258-263,282-284,286,289-294,296-302
+src/main/plugins/view/plugin-host-renderer-actions.ts
+  s_82d16862d4800e::t_834b93348a818b 37-39
+  s_82d16862d4800e::t_02b04f721f8766 36,54
+  s_e3e9a63990850c::t_5e7266bf2279e5 7-8,16-19,24-25,35,40,45-48,56-64,69,75-90
+src/renderer/src/components/plugins/view/plugin-chat-open-intent.ts
+  s_82d16862d4800e::t_31f83855cddffe 1-22
+src/renderer/src/lib/workspace/activation/workspace-activation-signal.ts
+  s_82d16862d4800e::t_cab45c995c84a9 8,10-14
+  s_e3e9a63990850c::t_c2bf0ec827ae4b 4-7,9,21-22
+src/renderer/src/runtime/web-session-tabs-sync/inventory/paired-chat-tab-reply.ts
+  s_82d16862d4800e::t_89d969ff37744c 39,68
+src/main/plugins/workers/host-api/plugin-host-open-chat.test.ts
+  s_82d16862d4800e::t_cb3931a4c298b0 6,56-60,63-64
+  s_82d16862d4800e::t_43f2b7a463bf84 1,3-5,7-21,25-37,42-55,61-62,65-74
+  s_82d16862d4800e::t_00fb791edb43c3 2,22-24,38-41
+src/renderer/src/store/slices/worktrees/session/set-active-worktree.ts
+  s_82d16862d4800e::t_834b93348a818b 26,192-194,200
+src/renderer/src/components/plugins/view/plugin-view-chat-open.test.ts
+  s_82d16862d4800e::t_8be5f035929798 5-6,37-76
+  s_82d16862d4800e::t_00fb791edb43c3 17-21
+  s_82d16862d4800e::t_43f2b7a463bf84 1-4,7-16,22-36,77
+src/main/plugins/view/plugin-chat-open-admission.ts
+  s_82d16862d4800e::t_cb3931a4c298b0 7-10,14,17-22,40-46
+  s_82d16862d4800e::t_2d678cec357752 1,6,11-13,15-16,23-39
+  s_82d16862d4800e::t_a8a7616301c715 2-5,47-63
+docs/reference/plugin-host-api.md
+  s_e3e9a63990850c::t_5cdb1bc5886b52 5,56,387-394,475
+resources/plugins/types/orca-host.d.ts
+  s_e3e9a63990850c::t_f4366288cdb3be 2,283-288
+src/main/plugins/view/plugin-view-desktop-binding.ts
+  s_e3e9a63990850c::t_e33d45f429d635 9-12,30-31,34-39
+src/main/plugins/view/plugin-view-reply-schema.ts
+  s_e3e9a63990850c::t_7cc4734c6bbb57 2,43-44
+src/main/plugins/workers/host-api/plugin-host-methods.ts
+  s_e3e9a63990850c::t_8f3dbf5b860724 189-190
+src/main/plugins/workers/host-api/plugin-host-workspace-method-bindings.ts
+  s_e3e9a63990850c::t_86bc3c217e0d5d 18-19,69-87
+src/main/runtime/rpc/methods/structured-sessions/conversation/structured-agent-session-reveal-scope.ts
+  s_98fb616be2ad74::t_4f7abfe9c84b1a 1-63
+src/preload/api/plugins/plugin-host-api.ts
+  s_e3e9a63990850c::t_ff63ae3f456b49 267
+src/preload/api/plugins/plugins-bridge.ts
+  s_e3e9a63990850c::t_07a908f01dce15 16,105-106
+src/renderer/src/components/plugins/view/plugin-view-ipc-bridge.ts
+  s_e3e9a63990850c::t_e3838916205cd6 8-14,17-24,27,36
+src/renderer/src/components/plugins/view/plugin-view-request-handler.ts
+  s_e3e9a63990850c::t_7e88ac19c3cc73 225-226,230-242
+src/renderer/src/components/terminal-pane/pty-connection/pane-pty-binding.ts
+  s_e3e9a63990850c::t_f7d0028aa2a965 1,108-115
+src/renderer/src/components/terminal/workspace-mounting/use-terminal-startup-activation.ts
+  s_e3e9a63990850c::t_27165f37b7281f 1,52,69,126-127
+src/renderer/src/lib/workspace/activation/worktree-activation-outcome.ts
+  s_e3e9a63990850c::t_5e1c001e78abeb 20,25
+src/renderer/src/lib/workspace/activation/worktree-activation-surface-selection.ts
+  s_e3e9a63990850c::t_2f9b69153ee460 16-17
+src/renderer/src/lib/workspace/activation/worktree-agent-activation-gate.ts
+  s_e3e9a63990850c::t_de729b77f78b4c 1,296-298
+src/shared/agent-session/capabilities/structured-agent-session-surface-capabilities.ts
+  s_e3e9a63990850c::t_e05ea355434e37 13-14,85
+src/shared/plugins/capabilities/plugin-capabilities.ts
+  s_e3e9a63990850c::t_a93105a9bd432e 82
+src/shared/plugins/declarative/testing/testing-host.ts
+  s_e3e9a63990850c::t_bac353273a161e 58
+src/shared/plugins/installation/plugin-host-version.ts
+  s_e3e9a63990850c::t_48787a2bafc598 29,56
+src/shared/plugins/view/plugin-view-protocol.ts
+  s_e3e9a63990850c::t_88ad29c4780398 1,13,91-92,129-135
+src/shared/plugins/workers/plugin-host-api-1-11.ts
+  s_e3e9a63990850c::t_2ff5e9438914c0 1-2
+src/shared/plugins/workers/plugin-host-api-chat-navigation.ts
+  s_e3e9a63990850c::t_a8bd6d7241bc63 1-64
+src/shared/plugins/workers/plugin-host-api-releases.ts
+  s_e3e9a63990850c::t_7d8a19d2ebdcf4 9,30-31
+src/shared/plugins/workers/plugin-host-api-worker-actions.ts
+  s_e3e9a63990850c::t_b9be7b48339a7e 1,21-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "23562ad8d29d08534ef499b61c7e645ffcee48f4",
+  "prompts": {},
+  "sessions": {
+    "s_82d16862d4800e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26076-1b35-7ff3-96bf-21d349ec1eb9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    },
+    "s_98fb616be2ad74": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25fe5-9588-7a21-a640-fb921a18f802",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    },
+    "s_e3e9a63990850c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25fd5-edb0-7661-8e90-feb1014a8049",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_00fb791edb43c3": 1,
+    "t_02b04f721f8766": 1,
+    "t_0a196f1d38917a": 1,
+    "t_2c6e1fffcf4f36": 1,
+    "t_2d678cec357752": 1,
+    "t_31f83855cddffe": 1,
+    "t_379e5c6d68baba": 1,
+    "t_381368a1be6067": 1,
+    "t_43f2b7a463bf84": 1,
+    "t_834b93348a818b": 1,
+    "t_89d969ff37744c": 1,
+    "t_8ab6f3b8073f63": 1,
+    "t_8be5f035929798": 1,
+    "t_a7fde170b09c54": 1,
+    "t_a8a7616301c715": 1,
+    "t_cab45c995c84a9": 1,
+    "t_cb3931a4c298b0": 1,
+    "t_cf711675130fde": 1,
+    "t_e5ced291678cfe": 1
+  }
+}

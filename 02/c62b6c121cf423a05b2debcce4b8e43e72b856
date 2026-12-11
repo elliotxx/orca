@@ -1,0 +1,57 @@
+src/main/host/safe-storage-availability.ts
+  s_fc098179f62e66::t_9eb6996840e3ea 1-7,20-30
+  s_614af1e4f7d8af::t_e9b2ba18a212de 31-32
+config/scripts/desktop-distribution/macos/README.private.md
+  s_fc098179f62e66::t_1c28319e15c70a 27-31,34-46
+src/main/host/serve-keychain-guard.ts
+  s_fc098179f62e66::t_9eb6996840e3ea 6,18-23
+src/main/index.ts
+  s_fc098179f62e66::t_9eb6996840e3ea 236-237
+  s_fc098179f62e66::t_ddfd663cc0a03c 235,238
+src/main/host/private-mac-keychain-startup.ts
+  s_fc098179f62e66::t_ddfd663cc0a03c 1-49
+src/main/host/private-mac-keychain-startup.test.ts
+  s_fc098179f62e66::t_879c7c3f66e9b9 1-18,20-54,56-60
+  s_fc098179f62e66::t_ddfd663cc0a03c 19,55
+  s_c48c2f456cc0c2::t_878cdac8cc4799 61-62
+src/main/host/macos-keychain-reachability.ts
+  s_fc098179f62e66::t_1c28319e15c70a 13-14,21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "02c62b6c121cf423a05b2debcce4b8e43e72b856",
+  "prompts": {},
+  "sessions": {
+    "s_614af1e4f7d8af": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26415-58ea-7903-b07f-2a9717f6d244",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    },
+    "s_c48c2f456cc0c2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a264ce-36fa-7203-82ec-4b4c360a55f4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    },
+    "s_fc098179f62e66": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26437-1237-71c2-822c-7fbf76950da1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1c28319e15c70a": 9,
+    "t_879c7c3f66e9b9": 9,
+    "t_9eb6996840e3ea": 9,
+    "t_ddfd663cc0a03c": 9
+  }
+}

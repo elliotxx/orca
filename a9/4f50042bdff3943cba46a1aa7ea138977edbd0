@@ -1,0 +1,31 @@
+src/renderer/src/components/tab-group/workspace-model/useTabGroupActivationCommands.ts
+  s_834e5c70f75ea7::t_6f3cb39f273064 13,41
+src/renderer/src/components/plugins/view/plugin-view-chat-open.test.ts
+  s_834e5c70f75ea7::t_f44b83fbfc6286 2,15-17,150,191,240-246,264,283,285,314,316,325,328,335,355,371-372
+  s_834e5c70f75ea7::t_f1de8a9aee8cf3 247-263,265-282,284,286-313,315,317-324,326-327,329-334,336-354,356-370,373
+src/renderer/src/components/plugins/view/plugin-view-chat-open-operation.ts
+  s_834e5c70f75ea7::t_6f3cb39f273064 26-29,260-269,276
+  s_834e5c70f75ea7::t_70425512e93038 270-273
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a94f50042bdff3943cba46a1aa7ea138977edbd0",
+  "prompts": {},
+  "sessions": {
+    "s_834e5c70f75ea7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26596-221f-7c82-8498-f237a9cf1718",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_6f3cb39f273064": 4,
+    "t_70425512e93038": 4,
+    "t_f1de8a9aee8cf3": 4,
+    "t_f44b83fbfc6286": 4
+  }
+}

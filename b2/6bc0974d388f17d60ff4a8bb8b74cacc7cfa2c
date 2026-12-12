@@ -1,0 +1,154 @@
+src/main/plugins/workers/host-api/plugin-host-open-chat.test.ts
+  s_b064033ba375a5::t_2013d223746d37 1-74
+src/shared/agent-session/capabilities/structured-agent-session-surface-capabilities.ts
+  s_b064033ba375a5::t_147d073e5244ff 13-16,87-88
+src/shared/plugins/workers/plugin-host-api-releases.ts
+  s_b064033ba375a5::t_14bad4659de8a0 9,30-31
+src/main/plugins/view/plugin-chat-open-admission.ts
+  s_b064033ba375a5::t_abe6b0fdd5b21e 1-71
+src/main/runtime/rpc/methods/structured-sessions/conversation/structured-agent-session-reveal-scope.ts
+  s_b064033ba375a5::t_1f2be36d47d8a3 1-131
+src/shared/plugins/declarative/testing/testing-host.ts
+  s_b064033ba375a5::t_4ea45d57d3eb93 58
+src/main/plugins/view/plugin-view-renderer-relay.ts
+  s_b064033ba375a5::t_ff36d11935f26e 5,11,13-35,43-44,49,51-54,63-74,92,105-108
+src/renderer/src/lib/agent-session/structured-agent-session-tab-activation.ts
+  s_b064033ba375a5::t_2a3f340f0d1054 10,22-27,29,37,49,68-69,95-96
+src/main/runtime/rpc/callers/teammate-method-classes.json
+  s_b064033ba375a5::t_18226a67ce8bf4 710
+src/renderer/src/lib/workspace/activation/folder-workspace-activation.ts
+  s_834e5c70f75ea7::t_8eb8e087e6b878 1-146
+src/shared/plugins/installation/plugin-host-version.ts
+  s_b064033ba375a5::t_201f0cca935bce 29,56
+src/shared/plugins/workers/plugin-host-api-workspace-methods.ts
+  s_b064033ba375a5::t_bbe02c58ce1815 70,72-73,263
+src/renderer/src/components/plugins/view/plugin-view-request-handler.ts
+  s_b064033ba375a5::t_a4a73023f52357 225-226,230-242
+src/renderer/src/lib/workspace/activation/worktree-activation-outcome.ts
+  s_b064033ba375a5::t_05f5447a41e20a 20,25
+src/renderer/src/runtime/web-session-tabs-sync/snapshots/store-patch.ts
+  s_b064033ba375a5::t_aa8bf2ca69fd98 31,218
+src/main/runtime/session-tabs/chat/structured-session-workspace-scope.ts
+  s_b064033ba375a5::t_cd8077fe0a8572 134
+src/main/plugins/workers/host-api/plugin-host-methods.ts
+  s_b064033ba375a5::t_e6ae8fba08e9b9 189-190
+src/renderer/src/components/plugins/view/plugin-view-chat-open-operation.ts
+  s_b064033ba375a5::t_106590f87392df 1-275
+src/renderer/src/components/terminal-pane/pty-connection/pane-pty-binding.ts
+  s_b064033ba375a5::t_989e3f725c2797 1,108-115
+src/renderer/src/components/plugins/view/plugin-chat-recovery.ts
+  s_b064033ba375a5::t_d6a0c3525be13d 1-71
+src/shared/rpc-contract/structured-agent-session/structured-agent-session-params.ts
+  s_b064033ba375a5::t_7761d0a65fe039 47,49-52,56-61
+src/shared/plugins/capabilities/plugin-capabilities.ts
+  s_b064033ba375a5::t_bf51085d36f5ad 82
+src/renderer/src/components/tab-group/workspace-model/useTabGroupActivationCommands.ts
+  s_b064033ba375a5::t_b0a7b426ba9f88 12-16,44-47
+src/shared/plugins/view/plugin-view-protocol.ts
+  s_b064033ba375a5::t_aba647ff6cb2c7 1,13,91-92,129-135
+resources/plugins/types/orca-host.d.ts
+  s_b064033ba375a5::t_8928a7c071621d 2,163,166,283-288
+src/renderer/src/components/plugins/view/plugin-view-chat-open.ts
+  s_b064033ba375a5::t_51508a4122fab9 1-72
+src/main/runtime/rpc/methods/structured-sessions/conversation/structured-agent-session-reveal.ts
+  s_b064033ba375a5::t_bfc501007b555e 1-9,38-41,47-63,70-71,73-85,103-105,109-115,117-120,122-129,169-182,187,191,196-204,236,265-267
+src/main/plugins/workers/host-api/plugin-host-workspace-method-bindings.ts
+  s_b064033ba375a5::t_ba83dd44847e60 18-19,69-87
+src/renderer/src/components/plugins/view/plugin-chat-workspace.ts
+  s_b064033ba375a5::t_e250688619c44f 1-65
+src/renderer/src/components/plugins/view/plugin-chat-open-intent.ts
+  s_b064033ba375a5::t_e0c09a8cae18e6 1-30
+src/main/bots/team-share/teammate-rules.test.ts
+  s_b064033ba375a5::t_5af7822c93405a 40
+src/shared/plugins/workers/plugin-host-api-chat-navigation.ts
+  s_b064033ba375a5::t_f29e711b9191d7 1-64
+src/renderer/src/runtime/web-session-tabs-sync/inventory/paired-chat-tab-reply.ts
+  s_b064033ba375a5::t_1640423e8be389 39,68
+src/renderer/src/components/terminal/workspace-mounting/use-terminal-startup-activation.ts
+  s_b064033ba375a5::t_d37c1053c21802 1,52,69,126-127
+src/renderer/src/components/native-chat/NativeChatStructuredSession.tsx
+  s_834e5c70f75ea7::t_8c06e3d9ac41bf 173,262
+  s_b064033ba375a5::t_007c960c1d8ec5 258
+src/renderer/src/lib/workspace/activation/worktree-agent-activation-gate.ts
+  s_b064033ba375a5::t_579c7177a7382a 1,296-298
+src/cli/skills/bundled-skill-guides.ts
+  s_b064033ba375a5::t_a720eeee96a2c7 3721,3725,3832-3833,3872-3873,3901
+src/shared/plugins/workers/plugin-host-api-worker-actions.ts
+  s_b064033ba375a5::t_962405a16ce2d8 1,21-22
+src/renderer/src/components/plugins/view/plugin-view-chat-open.test.ts
+  s_b064033ba375a5::t_8c8effe55d1708 1-111
+src/renderer/src/lib/workspace/activation/worktree-activation-surface-selection.ts
+  s_b064033ba375a5::t_300dc31d6394ee 16-17
+docs/reference/plugin-host-api.md
+  s_b064033ba375a5::t_e99f5755ba38ff 5,36,56,229,232,387-394
+  s_834e5c70f75ea7::t_1387a58c6b0383 475
+src/shared/plugins/workers/plugin-host-api-1-11.ts
+  s_834e5c70f75ea7::t_1387a58c6b0383 2
+  s_b064033ba375a5::t_cfab0d7088e40a 1
+src/renderer/src/components/plugins/view/plugin-view-ipc-bridge.ts
+  s_b064033ba375a5::t_eb9eef7c93d716 8-14,17-24,27,36
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_b064033ba375a5::t_16b248bf96d4d3 1100,1346
+src/main/plugins/view/plugin-host-renderer-actions.ts
+  s_b064033ba375a5::t_83060a0907cb74 7-8,16-19,24-25,35-40,45-48,54,56-64,69,75-90
+src/renderer/src/lib/agent-session/open/structured-session-restore.ts
+  s_b064033ba375a5::t_c0905f3900c467 30,164
+src/renderer/src/store/slices/worktrees/session/set-active-worktree.ts
+  s_b064033ba375a5::t_48fd59c40df42b 26,192-194,200
+src/renderer/src/runtime/local-structured-session-tabs-sync/inventory-refresh.ts
+  s_b064033ba375a5::t_1d228f7750b4db 91,98-99,101
+src/renderer/src/lib/workspace/activation/worktree-activation.ts
+  s_b064033ba375a5::t_7015b334fb2446 12-13,30,38-39,51-53,63-66,85,91-92,97-99,105-109,119,126,133-134,138-140,185,196-198
+src/shared/folder-workspaces/folder-workspace-host-id.ts
+  s_b064033ba375a5::t_101b326cc4897b 12-16
+src/preload/api/plugins/plugins-bridge.ts
+  s_b064033ba375a5::t_38f69c97470c7c 16,105-106
+src/main/plugins/view/plugin-view-reply-schema.ts
+  s_b064033ba375a5::t_1c67b8c6f221e6 2,43-44
+src/renderer/src/runtime/web-session-tabs-sync/snapshots/inventory-patch.ts
+  s_b064033ba375a5::t_922651932dd6fe 1-15
+src/preload/api/plugins/plugin-host-api.ts
+  s_b064033ba375a5::t_6aeadc5276f4be 267
+src/main/plugins/workers/host-api/plugin-host-workspace-list.ts
+  s_b064033ba375a5::t_bf4d12be1f46d3 10-11,64,71,175,177,220-228,237
+src/main/plugins/view/plugin-view-desktop-binding.ts
+  s_b064033ba375a5::t_004e62adfe7869 9-12,30-31,34-39
+src/main/runtime/rpc/dispatch/rpc-request-admission-prologue.ts
+  s_b064033ba375a5::t_b54aa2a2c11be8 121-140
+src/cli/skills/guides/orca-plugin-authoring/references/host-api.md
+  s_b064033ba375a5::t_43f663a8c5e379 5,9,116-117,156-157,185
+src/main/runtime/rpc/dispatch/scoped-chat-reveal-admission.test.ts
+  s_b064033ba375a5::t_4ee699ee410ad0 1-187
+src/renderer/src/lib/workspace/activation/workspace-activation-signal.ts
+  s_b064033ba375a5::t_2be3f036b7ea0a 5-15,22-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b26bc0974d388f17d60ff4a8bb8b74cacc7cfa2c",
+  "prompts": {},
+  "sessions": {
+    "s_834e5c70f75ea7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26596-221f-7c82-8498-f237a9cf1718",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_b064033ba375a5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a262d9-f0eb-7171-baef-edce5643cf20",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1387a58c6b0383": 1,
+    "t_8c06e3d9ac41bf": 1,
+    "t_8eb8e087e6b878": 1,
+    "t_feab7c230d1fc1": 2
+  }
+}

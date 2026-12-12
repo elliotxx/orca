@@ -1,0 +1,29 @@
+src/shared/plugins/workers/plugin-host-api-releases.ts
+  s_834e5c70f75ea7::t_f8a43ada4a4087 14-15
+src/shared/plugins/workers/plugin-host-api-reference-doc.ts
+  s_834e5c70f75ea7::t_1eb4db9008ed01 175,179-181
+src/shared/plugins/workers/plugin-host-api-1-11.ts
+  s_834e5c70f75ea7::t_1eb4db9008ed01 1-2
+docs/reference/plugin-host-api.md
+  s_834e5c70f75ea7::t_c81129117eb74b 460,475
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fc280e8fc3e15b8caa2504377e94a487a68967e0",
+  "prompts": {},
+  "sessions": {
+    "s_834e5c70f75ea7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26596-221f-7c82-8498-f237a9cf1718",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1eb4db9008ed01": 5,
+    "t_f8a43ada4a4087": 5
+  }
+}

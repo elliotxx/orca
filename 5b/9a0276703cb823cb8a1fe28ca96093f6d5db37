@@ -1,0 +1,77 @@
+src/renderer/src/lib/agent-session/open/chat-open-intent.ts
+  s_834e5c70f75ea7::t_acad48a104063a 24,59-66
+src/renderer/src/lib/workspace/activation/workspace-activation-signal.ts
+  s_834e5c70f75ea7::t_0f4cd410aefa31 1-2
+  s_834e5c70f75ea7::t_832f2384154a5c 29-30
+  s_834e5c70f75ea7::t_ac69100bf585e9 7,14,17-20,24-28
+src/renderer/src/components/terminal-pane/pty-connection/pane-pty-binding.ts
+  s_834e5c70f75ea7::t_0f4cd410aefa31 1-4,48-63,127,133,135-136,177
+  s_834e5c70f75ea7::t_dc922df5dbdc28 128-132,134
+src/renderer/src/components/plugins/view/plugin-chat-open-intent.ts
+  s_834e5c70f75ea7::t_94df455d8a1a99 70
+  s_834e5c70f75ea7::t_9c854f07f6af4f 2-5,35-69
+src/renderer/src/components/terminal-pane/pty-connection/reattach/deferred-session-reattach-connect.test.ts
+  s_834e5c70f75ea7::t_c3c3fc9368760f 38-42,145,302,304,315-328
+src/renderer/src/components/sidebar/workspace-card/review/WorkspaceAttachmentOrigins.tsx
+  s_834e5c70f75ea7::t_0f4cd410aefa31 10-11,38,40-42
+src/renderer/src/components/plugins/view/plugin-view-chat-open-operation.ts
+  s_834e5c70f75ea7::t_1a84b3d7e3e416 10,49-64,82,104,169-171,183-185,215-217,227-244,246,251,258
+src/renderer/src/lib/workspace/activation/reveal-terminal-pane.ts
+  s_834e5c70f75ea7::t_e32c1563331d08 4,17
+src/renderer/src/components/tab-group/workspace-model/useTabGroupActivationCommands.ts
+  s_834e5c70f75ea7::t_0f4cd410aefa31 12,55
+src/renderer/src/lib/keyboard/tab-number-shortcuts.ts
+  s_834e5c70f75ea7::t_e32c1563331d08 11,113
+src/renderer/src/components/plugins/view/plugin-view-chat-open.ts
+  s_834e5c70f75ea7::t_e32c1563331d08 79,87
+  s_834e5c70f75ea7::t_e3f37b7ed9a8af 47
+  s_834e5c70f75ea7::t_69c55b21bbe781 85
+  s_834e5c70f75ea7::t_21c88cfcb0d17c 2,4,7,15-21,29,37-46,48-53,59,62-65,67-74,76,78,80-84,89-91
+src/renderer/src/components/terminal-pane/pty-connection/lifecycle/pane-pty-exit.host-lost.test.ts
+  s_834e5c70f75ea7::t_c3c3fc9368760f 3-7,35,51,54,114-115,117-123,125
+src/renderer/src/lib/workspace/tabs/ipc-tab-switch.ts
+  s_834e5c70f75ea7::t_e32c1563331d08 15,62-64
+docs/reference/plugin-host-api.md
+  s_834e5c70f75ea7::t_7b3712ee78a166 475
+src/renderer/src/components/plugins/view/plugin-view-chat-open.test.ts
+  s_834e5c70f75ea7::t_9c7c2653489e2f 2,10-15,20,23-25,129-136,138-146,148-150,153-159,168-170,178-182,187-189,197-200,203,205-215,217-226,232-234
+  s_834e5c70f75ea7::t_885c87bb93d0f6 1,21-22,171-173,183-186
+  s_834e5c70f75ea7::t_25b874d909a88e 137,151-152,174-177
+  s_834e5c70f75ea7::t_c71f818680f67e 16-19,147,201-202,204
+  s_834e5c70f75ea7::t_dc922df5dbdc28 160-167,190-196,216,227-231
+src/shared/plugins/workers/plugin-host-api-1-11.ts
+  s_834e5c70f75ea7::t_ac688414a5d094 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5b9a0276703cb823cb8a1fe28ca96093f6d5db37",
+  "prompts": {},
+  "sessions": {
+    "s_834e5c70f75ea7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26596-221f-7c82-8498-f237a9cf1718",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_0f4cd410aefa31": 2,
+    "t_1a84b3d7e3e416": 2,
+    "t_21c88cfcb0d17c": 2,
+    "t_25b874d909a88e": 2,
+    "t_885c87bb93d0f6": 2,
+    "t_9c7c2653489e2f": 2,
+    "t_9c854f07f6af4f": 2,
+    "t_ac688414a5d094": 2,
+    "t_ac69100bf585e9": 2,
+    "t_acad48a104063a": 2,
+    "t_c3c3fc9368760f": 2,
+    "t_c71f818680f67e": 2,
+    "t_dc922df5dbdc28": 2,
+    "t_e32c1563331d08": 2,
+    "t_e3f37b7ed9a8af": 2
+  }
+}

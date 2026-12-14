@@ -1,0 +1,28 @@
+src/renderer/src/components/terminal-pane/pty-connection/lifecycle/pane-pty-exit.hibernation.test.ts
+  s_c23f917fb90bc6::t_0b26d24074d220 120,162-177
+  s_c23f917fb90bc6::t_1a75a53df2440d 178
+src/renderer/src/components/terminal-pane/pty-connection/lifecycle/hibernated-pane-wake.ts
+  s_c23f917fb90bc6::t_09bbe50ff522c5 56,62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "79998056492a9b796598473b90a74fb0136d3dba",
+  "prompts": {},
+  "sessions": {
+    "s_c23f917fb90bc6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27526-7de1-7003-b248-4f69380d9a6c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_01f21af10bab4d": 1,
+    "t_09bbe50ff522c5": 1,
+    "t_0b26d24074d220": 1,
+    "t_67c8af5a32c502": 1
+  }
+}

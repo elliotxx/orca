@@ -1,0 +1,70 @@
+config/scripts/diagnostics/verify-prewake-private-startup.cjs
+  s_ded3ab009caba6::t_5eef6debf2cd10 45,73,77,121-125,157-162
+  s_ded3ab009caba6::t_3207d45b99b211 74,84,114-120,126-128,153-156
+  s_ded3ab009caba6::t_b9b08564c5b751 75-76,78-83
+config/scripts/diagnostics/attribute-prewake-shadow.mjs
+  s_ded3ab009caba6::t_f23abe7901382f 160-162,170-172,252
+  s_ded3ab009caba6::t_6a260d4fd68923 67-68,79
+  s_ded3ab009caba6::t_6cb40d4230c530 1-18,23-66,69-78,80-101,105-107,111-113,116,119-122,125-126,131-133,138,141-152,163-169,173-174,178-196,200-228,236-246,249-251,253-262,266-268,270
+  s_ded3ab009caba6::t_b9b08564c5b751 19-22,102-104,108-110,114-115,117-118,123-124,127-130,134-137,139-140,153-159,175-177,197-199,229-235,247-248,263-265
+  s_ded3ab009caba6::t_89f97bbfac5cdb 269
+src/main/runtime/orchestration/mailbox/structured-mail/prewake-shadow-audit.test.ts
+  s_ded3ab009caba6::t_e8d8d73fde3704 239-244
+  s_ded3ab009caba6::t_00d16489c7b648 229-238,245-247
+config/scripts/diagnostics/summarize-prewake-shadow.mjs
+  s_ded3ab009caba6::t_c859e3cea9ca40 6,141,143-145,149,151
+  s_ded3ab009caba6::t_b9b08564c5b751 7-21,29-30,32-50,55-72,74-82,84-85,87-110,113,116,125-135,140,146-148
+  s_ded3ab009caba6::t_97096f3fff074c 22-27,31
+  s_ded3ab009caba6::t_b0c5bc07a1cd93 51-54
+  s_ded3ab009caba6::t_23649c4b12bd28 142,150
+config/scripts/diagnostics/prewake-shadow-daily-macos.md
+  s_ded3ab009caba6::t_a8d87108f57e4f 1-16,18-43
+  s_ded3ab009caba6::t_84c8eaf939c5b0 17
+src/main/runtime/orchestration/mailbox/structured-mail/prewake-shadow-audit.ts
+  s_ded3ab009caba6::t_e0743ffcd5a09e 1,17-25,29-32,39,41-45,48-49,57,63,79-87,90-97,99,101-105,190-196
+  s_ded3ab009caba6::t_647c19d82f5f93 89
+  s_ded3ab009caba6::t_cec4b493ae5c7f 2
+  s_ded3ab009caba6::t_ecc2eeb8c0f683 26-28,40,47,54
+config/scripts/diagnostics/attribute-prewake-shadow.test.mjs
+  s_ded3ab009caba6::t_2c0d2f0ffcc01a 92
+  s_ded3ab009caba6::t_e8d8d73fde3704 1-44,46-91,93-143
+  s_ded3ab009caba6::t_9753dc8a3d56d9 45
+config/scripts/diagnostics/prewake-shadow.md
+  s_ded3ab009caba6::t_0176182fc1180c 29-30,45,68
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "84afb8cd6b8a7ed1d1d360581a80b2121959bc85",
+  "prompts": {},
+  "sessions": {
+    "s_ded3ab009caba6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a272a9-7148-7122-8030-2f8740c3fd64",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_00d16489c7b648": 5,
+    "t_125a30847c9496": 5,
+    "t_2c0d2f0ffcc01a": 5,
+    "t_3207d45b99b211": 5,
+    "t_5eef6debf2cd10": 5,
+    "t_647c19d82f5f93": 5,
+    "t_6a260d4fd68923": 5,
+    "t_6cb40d4230c530": 5,
+    "t_97096f3fff074c": 5,
+    "t_a8d87108f57e4f": 5,
+    "t_b0c5bc07a1cd93": 5,
+    "t_b9b08564c5b751": 5,
+    "t_c859e3cea9ca40": 5,
+    "t_cec4b493ae5c7f": 5,
+    "t_e0743ffcd5a09e": 4,
+    "t_e8d8d73fde3704": 5,
+    "t_ecc2eeb8c0f683": 5,
+    "t_f23abe7901382f": 5
+  }
+}

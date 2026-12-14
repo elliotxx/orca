@@ -1,0 +1,39 @@
+src/renderer/src/components/terminal-pane/pty-connection/lifecycle/pane-pty-exit.hibernation.test.ts
+  s_28a931ffba47c0::t_400349770396cb 109-112
+  s_28a931ffba47c0::t_3605b05d8f00d9 149
+  s_28a931ffba47c0::t_30a1f08849530e 1-108,113-148,150-160
+src/renderer/src/components/terminal-pane/pty-connection/lifecycle/hibernated-pane-wake.ts
+  s_28a931ffba47c0::t_daa571e3368ccf 56-60,66-72,74
+  s_28a931ffba47c0::t_9bc9ae0db4be0e 2-5,55,61-65,73,75-79,88-94,109,126,140,146,157
+src/renderer/src/lib/workspace/activation/workspace-activation-signal.ts
+  s_28a931ffba47c0::t_400349770396cb 9
+  s_28a931ffba47c0::t_9bc9ae0db4be0e 10-11,17-26,28-30,54-55
+src/renderer/src/components/terminal-pane/pty-connection/lifecycle/pane-pty-exit.ts
+  s_28a931ffba47c0::t_9bc9ae0db4be0e 15,196-197,204-208,210-213
+src/renderer/src/components/terminal-pane/pty-connection/pane-pty-binding.ts
+  s_28a931ffba47c0::t_9bc9ae0db4be0e 17-20,58,178
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "aba82c8f85092499362ac3129230d5d4df961244",
+  "prompts": {},
+  "sessions": {
+    "s_28a931ffba47c0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27510-d019-7290-8eaa-bac695302ccd",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_30a1f08849530e": 1,
+    "t_3605b05d8f00d9": 1,
+    "t_400349770396cb": 1,
+    "t_9bc9ae0db4be0e": 1,
+    "t_c14d821b55a7da": 1,
+    "t_daa571e3368ccf": 1
+  }
+}

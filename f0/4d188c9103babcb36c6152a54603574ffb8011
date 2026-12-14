@@ -1,0 +1,102 @@
+src/main/runtime/rpc/dispatch/scoped-chat-reveal-admission.test.ts
+  s_cb5f2f29b0bd46::t_b67129e3bcbb0d 97-98
+  s_7923e14db35393::t_1680db5fde1114 18,21,71,84,88-96,99,103-104,108,127,136,142,154
+docs/reference/plugin-host-api.md
+  s_19dcd4a4db684c::t_64fe6db5396f44 36,56,229,232,389
+resources/plugins/types/orca-host.d.ts
+  s_9b8e6619cf7804::t_6e0dfe7a4e8c68 163,166,283
+src/cli/skills/bundled-skill-guides.ts
+  s_19dcd4a4db684c::t_e1deed553116d0 3834-3835,3874
+src/cli/skills/guides/orca-plugin-authoring/references/host-api.md
+  s_19dcd4a4db684c::t_c115b6cc796e7a 116-117,156
+src/main/plugins/workers/host-api/plugin-host-workspace-list.ts
+  s_bd8b0eb855f3d9::t_81be8a85f8677f 172,215-218,227
+src/main/runtime/rpc/dispatch/rpc-request-admission-prologue.ts
+  s_51db454b710b67::t_b8e8d336c89793 121,127,135
+src/main/runtime/rpc/methods/structured-sessions/conversation/structured-agent-session-reveal-scope.ts
+  s_51db454b710b67::t_97b6802f56566a 18,26,30-31,34,36,61-65
+src/main/runtime/rpc/methods/structured-sessions/conversation/structured-agent-session-reveal.ts
+  s_51db454b710b67::t_2995e6d9171506 70-71,73-78,80-84,86,177
+src/main/runtime/session-tabs/chat/structured-session-workspace-scope.ts
+  s_bd8b0eb855f3d9::t_74e37aea260a64 134
+src/renderer/src/components/plugins/view/plugin-chat-recovery.ts
+  s_cb5f2f29b0bd46::t_74c9467b03d3ed 9,12-13,17,21,23
+src/renderer/src/components/plugins/view/plugin-chat-workspace.ts
+  s_bd8b0eb855f3d9::t_ea9e300fb799aa 22,30
+src/renderer/src/components/plugins/view/plugin-view-chat-open-operation.ts
+  s_cb5f2f29b0bd46::t_6a578846ce0f37 11-13,17,37,103,106,109-112,119,137-140,161,203-209,229,240
+src/renderer/src/components/plugins/view/plugin-view-chat-open.test.ts
+  s_cb5f2f29b0bd46::t_b64dbaa1f32ff5 16-21,37,147-150,179,204-282
+src/renderer/src/components/plugins/view/plugin-view-chat-open.ts
+  s_51db454b710b67::t_dd13f5be84ae82 11,29-34
+src/renderer/src/lib/agent-session/structured-agent-session-tab-activation.ts
+  s_bd8b0eb855f3d9::t_6f732ea1735827 67,93
+src/shared/folder-workspaces/folder-workspace-host-id.ts
+  s_bd8b0eb855f3d9::t_d925b1ef7d2d88 12-13
+src/shared/plugins/workers/plugin-host-api-chat-navigation.ts
+  s_bd8b0eb855f3d9::t_1787232cc9f94b 42,50
+src/shared/plugins/workers/plugin-host-api-workspace-methods.ts
+  s_bd8b0eb855f3d9::t_d54618e626bf15 70-71,262
+src/shared/rpc-contract/structured-agent-session/structured-agent-session-params.ts
+  s_bd8b0eb855f3d9::t_c1da48b6f26f7a 51,56-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f04d188c9103babcb36c6152a54603574ffb8011",
+  "prompts": {},
+  "sessions": {
+    "s_19dcd4a4db684c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2755d-fa6e-71f1-b10f-fda4c6758cd5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    },
+    "s_51db454b710b67": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27426-a623-7a90-97ff-88f896770730",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    },
+    "s_7923e14db35393": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26c86-307b-7ba1-9273-b75d18d1bdff",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    },
+    "s_9b8e6619cf7804": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2746a-b218-76c3-8f0f-fcceefadc9c1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    },
+    "s_bd8b0eb855f3d9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27596-46b1-7b02-967b-3bbe00a0b5e6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    },
+    "s_cb5f2f29b0bd46": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27596-85e3-74a1-bfe2-2e008b5177ee",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1e7a95e7581f2a": 1,
+    "t_b67129e3bcbb0d": 1
+  }
+}

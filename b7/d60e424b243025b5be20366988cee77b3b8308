@@ -1,0 +1,64 @@
+src/main/runtime/orchestration/mailbox/structured-mail/prewake-shadow.test-fixture.ts
+  s_ded3ab009caba6::t_2357e5d1580f6d 1-16,18-26,28-63,65-127,130-204
+  s_ded3ab009caba6::t_0800a164cce0d1 17
+  s_ded3ab009caba6::t_032177e52dec91 27
+  s_ded3ab009caba6::t_92ef3412faa9dc 64
+  s_ded3ab009caba6::t_8cebcabb106e44 128-129
+config/build-plugins/private-mac-profile-banner.ts
+  s_ded3ab009caba6::t_fca784edb4a49c 33-38,40
+src/main/runtime/orchestration/mailbox/structured-mail/prewake-shadow.test.ts
+  s_ded3ab009caba6::t_2357e5d1580f6d 3-17
+  s_5460aaa910e782::t_7947dceb706342 18-82,84-86,88-109,111-112,115,118-122,125-236,238-275
+config/scripts/diagnostics/verify-prewake-private-startup.cjs
+  s_ded3ab009caba6::t_53531674f95b05 1-89,91-92,94-121,123-136
+  s_5dadd0d8be997c::t_cb28f0bbb52004 90,93,122
+config/scripts/diagnostics/prewake-shadow.md
+  s_ded3ab009caba6::t_a5289b66ead354 29,35,43,57-66,70
+src/main/runtime/orchestration/mailbox/structured-mail/prewake-shadow-audit.test.ts
+  s_101f3acc816162::t_fe04d2d0a68b3d 1-239
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b7d60e424b243025b5be20366988cee77b3b8308",
+  "prompts": {},
+  "sessions": {
+    "s_101f3acc816162": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a272c8-e1f0-74f3-b459-3cd53a64d17d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    },
+    "s_5460aaa910e782": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a272c5-0439-7493-acbb-5e8676648162",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    },
+    "s_5dadd0d8be997c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26ae9-48e6-7b00-b290-e82b4061403e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    },
+    "s_ded3ab009caba6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a272a9-7148-7122-8030-2f8740c3fd64",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2357e5d1580f6d": 2,
+    "t_53531674f95b05": 2,
+    "t_fca784edb4a49c": 2
+  }
+}

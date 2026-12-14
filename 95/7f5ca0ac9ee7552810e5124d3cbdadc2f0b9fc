@@ -1,0 +1,1805 @@
+src/main/acp/acp-dialects/devin-rate-limit.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1,4,42
+src/cli/session-search/agent-session-search-format.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-68
+src/main/antigravity/antigravity-chat-sign-in.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-4,12-18,20,69-71,167-168,173-194,228,237,240,255-256,326-330
+src/main/antigravity/antigravity-sign-in-failure.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 127-133,141-150,174-185
+src/main/bots/bot-memory-readd-guard.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 70-72
+mobile/src/agents/agent-list-window.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-187
+src/main/ai-vault/structured-sessions/shell-command-words.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 109-116,118-119,133-144,148,150-183,185-200,202-203,209-210,223-234,236,243-244
+src/main/browser/extensions/side-panel/browser-extension-side-panel-routing.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-79
+mobile/src/session/tabs/MobileSessionSidebarTabs.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 14,31-34,41-42,60,72-73,78,131-133,266-267,271,306-307,352,354
+src/main/ai-vault-search/scope/session-search-scope-resolution.performance.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-54
+mobile/src/bots/sharing/use-host-orca-sign-in.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 13,20-23,61,98-105
+src/cli/bots/bot-tools.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 61-66
+src/cli/runtime/serve/startup/serve-orcad-launch.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 2,20-25,27,170-172,181-182,191,203-287,289
+  s_c44b7d49eb0d82::t_346953ab1a9e4c 288
+src/cli/files/file.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 2,10,166-167,229
+src/main/bots/team-share/teammate-rules.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 30
+mobile/src/session/native-chat/transcript/turn-state/mobile-native-chat-reply-actions.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-41
+src/renderer/src/lib/workspace/activation/folder-workspace-activation.ts
+  s_c44b7d49eb0d82::t_54fb35c6daaa06 73-76
+  s_c44b7d49eb0d82::t_bc816019e28e41 71-72
+  s_c44b7d49eb0d82::t_550ffc18398d72 77-79
+mobile/src/terminal/webview/TerminalWebView.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1,22-23,32-33,36-51
+src/cli/skills/guides/orca-cli/references/bot-import.md
+  s_c44b7d49eb0d82::t_ba974b8a08c122 85,91,93,107
+src/main/bots/bot-items-link-join.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 9,94-123
+  s_c44b7d49eb0d82::t_cb828658e60989 124-125
+.github/workflows/release-mac-build.yml
+  s_c44b7d49eb0d82::t_ba974b8a08c122 223-224,392
+mobile/src/session/native-chat/host-copy-text.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-67
+src/cli/discovery/flag-help-text.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 23,33-34,42
+cloud/packages/relay-contract/package.json
+  s_c44b7d49eb0d82::t_ba974b8a08c122 11,13
+mobile/src/i18n/locales/es.json
+  s_c44b7d49eb0d82::t_ba974b8a08c122 634,636-646,734,1592-1594,1609-1631,2317-2342,2569-2616,3048-3049,3089,3111-3119,4076,4646-4648,4651-4655,4877-4882,4957-4962,5513,5517-5552,5555-5557,5562-5566,5568,5570-5571,5573-5584,5587,5595-5597,5711-5714,5749-5753,5758-5774,6349-6350,6413-6435,6754,6819-6831,7052-7055,7074-7076,7101-7138,7208-7209,7339-7341,7951-7960,9945,10057-10106
+mobile/src/files/explorer/mobile-file-explorer-rows.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 109
+src/main/antigravity/antigravity-plugin-bin.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-142
+src/cli/hosts/execution-host-flag.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 23,299-301
+docs/site/content/docs/agents/usage-tracking.mdx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 16
+config/scripts/locale-catalog/locale-translation-policy.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 150,369,372
+mobile/src/bots/MobileBotWorkerRow.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 58,68-69,92,115
+src/main/agent-cli-update/agent-cli-update-agents.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 9,13,24-25,91,115,119-123,180-188,200,202-211,236-240,261-272
+  s_c44b7d49eb0d82::t_af037436aa531d 273
+mobile/src/components/host-connection/HostRouteNoticeBanner.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 4,11,18-19,27-30,38,45-70,76,97-129,131-133,139-147
+src/cli/specs/window.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-45
+src/cli/specs/core.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 15-18,20-21,23-29
+config/scripts/workflow/source-routing/pr-package-test-paths.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 199-200,229-230,281,291
+mobile/src/accounts/provider-account-sections.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 8,111
+mobile/src/bots/MobileBotGroupRoom.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 118,128-129,165,283,291,293,388
+mobile/src/transport/rpc/rpc-refusal-message.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-67
+mobile/src/source-control/review/review-notes/MobileSessionDiffLineRow.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 91,119
+mobile/src/agents/agent-list-model.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 8,41-47,55,83-98,101,105-106,161,165,170-181,186,211,254-258,262,266
+mobile/src/home/use-home-wsl-agents.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 6-7,24-25,55,63-64,124-128
+src/main/antigravity/antigravity-sign-in-url.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-4
+mobile/src/source-control/changes/MobileSourceControlChangesHeader.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 2-9,37-41,47,51-64,71,73-81,83,143-159
+src/main/ai-vault/parsing/session-root-dedup.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 16
+src/main/connector-cloud/local-connector-host-lifecycle.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-306
+mobile/src/files/attachments/mobile-chat-attachment-document-read.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-143
+mobile/src/bots/items/bot-item-prose-scale.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 10,13,15,17-18
+AGENTS.md
+  s_c44b7d49eb0d82::t_ba974b8a08c122 9
+src/cli/google/google-read-format.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 114-119,141,202
+mobile/src/files/media/mobile-media-segment-cursor.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-232
+mobile/src/tasks/project-board/mobile-tasks-project-detail-drawer.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 97-99
+config/patches/vitest@5.1.2.patch
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-12
+config/scripts/static-analysis/ratchet-baseline/ratchet-baseline.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1,24-53
+  s_101f3acc816162::t_a67b94dde03f73 54-55
+mobile/src/session/native-chat/input/session-options/use-mobile-native-chat-session-option-controller.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 4,26-35,92-106,150-163,170-171,173
+src/cli/google/google-read-format.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 191,208-209,216-217
+  s_c44b7d49eb0d82::t_45b76d6a2e6227 218
+mobile/src/bots/items/inline-approval-consent.test.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 85-91
+docs/site/content/docs/settings.mdx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 37
+src/cli/runtime/connection/remote-runtime-compat-gate.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 20-23,38-39,43-45,57-58,77-79,112-152,154-170,172-226,230-259
+src/main/browser/agent-browser/commands/agent-browser-bridge-interaction-commands.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1,35-37,159-166,168-211
+config/scripts/localization/source-extraction/localization-ast-queries.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 61-69,72-75,78,96-106
+README.md
+  s_c44b7d49eb0d82::t_ba974b8a08c122 96,304,312,314
+src/main/connector-cloud/bot-avatar-sync-hello.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 45,69-70
+config/recurring-timer-baseline.txt
+  s_c44b7d49eb0d82::t_ba974b8a08c122 66
+src/main/automations/runtime-automation-service.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 4,206,223-226,231,237,244-249
+src/cli/hosts/relayed-wsl-host-list.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-100
+src/main/browser/cdp/input/cross-site-frame-wheel-flush.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-143
+config/scripts/typecheck/project-execution/typecheck-host-memory-lease.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-500
+src/main/acp/turns/acp-steer-cancel.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 9,17-19,56-61,67-82,98
+src/main/browser/cdp/input/guest-frame-input-sessions.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 29-33,130-132
+mobile/src/components/list/section-header-styles.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 15-17,23-24,26-33,37-38
+src/main/browser/document-preview/doc-preview-granted-file-read.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-114
+src/main/claude/structured/dispatch/claude-faulted-agent-replacement.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-152
+.github/workflows/release-cut.yml
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1337-1340,1554-1558,1804-1817
+  s_101f3acc816162::t_ae6bee24314dae 1818
+mobile/src/i18n/locales/de.json
+  s_c44b7d49eb0d82::t_ba974b8a08c122 632,634-644,747,1546-1548,1563-1585,2257-2278,2504-2551,2973-2974,3014,3035-3043,3962,4522-4524,4527-4528,4530,4749-4754,4826-4831,5364,5368-5403,5406-5408,5413-5417,5419,5421-5422,5424-5435,5438,5446-5448,5557-5560,5595-5599,5604-5620,6187-6188,6249-6271,6585,6650-6662,6883-6886,6905-6907,6932-6969,7038-7039,7167-7169,7768-7777,9742,9854-9903
+config/vite.web.config.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 2,19,22-25,46
+src/main/acp/acp-dialects/provider-billing-refusal.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-14
+mobile/src/host-screen/identity/updates/host-orca-update-failure-copy.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-78
+config/scripts/static-analysis/ratchets/renderer-state/check-workspace-record-read-ratchet.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 3-6,66-71
+mobile/src/bots/connectors/bot-slack-operations.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 9-10,25-27
+src/main/browser/cdp/debugger/electron-debugger-lease.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 8,15-19,41-48,57-60,68,73-74,84-86,96,101-105,117
+mobile/src/mcp-servers/use-mcp-host-bots-enabled.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-43
+src/main/bots/team-share/bot-invite-email.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-2,17-18,55-63
+  s_c44b7d49eb0d82::t_49e8f0f4c7c25f 64
+mobile/src/files/explorer/mobile-file-explorer-operations.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1,55-94
+  s_c44b7d49eb0d82::t_2d9fd49100a167 95
+src/cli/orchestration/workers/worker-output.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 4-5,56-59
+mobile/src/tasks/project-board/mobile-tasks-github-project-list.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 192,268
+src/cli/hosts/relayed-wsl-refusal.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-67
+src/main/browser/extensions/tabs-and-windows/browser-extension-discarded-tabs.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 24,242
+src/main/agent-hooks/first-work/first-work-rename-verdicts.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 39-41,43,48-59,63,67
+src/main/bots/team-share/teammate-terminals.test-support.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 10,21,26
+mobile/src/session/native-chat/input/tasks/MobileNativeChatBackgroundTasks.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 217-221
+mobile/src/session/tabs/MobileSessionOtherWorkspaces.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 34-35,52,156,164-165
+mobile/src/terminal/terminal-webview-html/document-shell.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1,10-11,32,36-38
+src/main/antigravity/native-macos-credentials.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 12-16,68-75,84-88,90,100,113,116-117,206-207
+config/ast-grep/rule-tests/no-side-effect-in-optional-hmr-call-test.yml
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-19
+src/main/browser/import/browser-extensions-import.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 34,75-80,82
+src/cli/plugins/authoring/plugin-panel-check.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 10,99-106,112,152-153,157,210-215
+mobile/src/session/native-chat/input/prompts/MobileNativeChatWorkerApproval.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 104
+mobile/src/session/native-chat/input/prompts/MobileNativeChatPermissionContext.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-244
+src/main/ai-vault/runtime-hosts/runtime-session-search-call.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-41
+src/main/acp/acp-dialects/cursor-dialect.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 40-62
+src/cli/hosts/environment.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 88-89,95-98,109-110,112-114,180-208
+  s_c44b7d49eb0d82::t_1734e88d73c4a8 209-210
+src/main/ai-vault/scan-paging/unlimited-session-scan.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-43
+src/main/browser/agent-browser/commands/agent-browser-bridge-key-commands.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 24-30,39-40,48-51,54-59,61-67,115-117,119,123,125-128,140-179,181,183-184
+src/main/acp/discovery/acp-listing-signed-out.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 10-13
+src/main/bots/bot-chat-attachment-references.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 87-95,129-140
+src/main/ai-vault/scan-paging/codex-compact-listing.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-113
+src/main/antigravity/agy-login-copy.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 2-6,16-34,55,60-72,75-107,109-110,114-115,117,120-121,125-126,132-143,145-150,159-160,183,186-196,199-200,203-211,213
+mobile/README.md
+  s_c44b7d49eb0d82::t_ba974b8a08c122 154,161
+src/main/ai-vault-search/scope/session-search-store-scope-catalog.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 10-13,19,21-22,38,40-46
+cloud/packages/cloud-database/package.json
+  s_c44b7d49eb0d82::t_ba974b8a08c122 21,24
+src/main/acp/launch/acp-launch-contract.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 26,30-37,65,75-77,130,235-236,296
+src/main/browser/cdp/input/offscreen-frame-pointer-route.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 7,13-18,49-52,112-119,246-249,254-272,275,279-280,283-288,292-295,306-310,324
+.github/workflows/cloud-verify.yml
+  s_c44b7d49eb0d82::t_ba974b8a08c122 109-110
+mobile/src/components/nav-bar/NavBar.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1,4,22,26-75,95-96,113,120-127,168-173,296-306
+mobile/src/files/explorer/use-mobile-file-explorer-symlinks.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-220
+src/cli/specs/environment.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 20-22,29,35
+src/cli/workspaces/worktree-ps.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 36
+mobile/src/i18n/en-runtime-required.json
+  s_c44b7d49eb0d82::t_ba974b8a08c122 29-36,39-42,59-73,93-97,113,115,119,121,142-144,147-156,174-175,198-204,206,209-212,578-594,809-818,892-899,904-941
+  s_c44b7d49eb0d82::t_0f9539369ff5d4 942
+src/main/ai-vault/scanners/jcode/session-scanner-jcode-parser.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-3,5-7,88-123
+  s_c44b7d49eb0d82::t_3a043cce58f8f0 124
+config/scripts/typecheck/project-execution/run-typecheck-projects-in-parallel.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 12-15,19,22,29,35-38,109-113,237,244,274-277,280-304,315,327
+config/scripts/static-analysis/process-boundaries/main-blocking-helper-propagation.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 4,42-44,68-74,196-200,218,220-221,223-234,248-250,307-311
+src/main/antigravity/agy-login-store-snapshot.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 7-11,17-22,24,26,37-42,49,51-65,67-72,77-81,83-94,97-100,104,112,118-119,121-122,129-135,137-141,144-146,149-150,153,159,164,169,171-172,176,180,183,185,191-192,210,214,219,223,225,231-239,241-242,245-246,253,257,265,272-275,301-304,309,312,314-315,319-330,335-338,343,349-351
+src/main/agent-hooks/first-work/first-work-no-branch-pause.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 102-103
+src/main/acp/options/acp-structured-options.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 5,37,255,258
+src/main/agent-cli-update/agent-cli-updater-process.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 5,9-10,25-26,29,31,55,61-63,65-67,86
+mobile/src/session/native-chat/transcript/notices/native-chat-notice-line-text.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-5,14,25-32,97-98,106
+mobile/src/session/native-chat/input/session-options/native-chat-session-option-copy.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 39-40
+mobile/src/automations/automation-run-presentation.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 140-207,263-270
+  s_c44b7d49eb0d82::t_f4daa7b1bb7514 271-272
+mobile/src/mcp-servers/MobileMcpServersScreen.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 9,44,62-63,235
+mobile/src/host-screen/identity/updates/host-orca-update.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 21,143,147-148,151-152,157-166,168,173-177,179,183,186-188,192-197,258-267,291
+src/main/browser/network/tunnels/browser-network-tunnel-shared-socket-window.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-329
+mobile/src/session/native-chat/input/prompts/MobileNativeChatPermission.web.test.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-307
+src/cli/hosts/omitted-host-scope-selectors.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-30
+src/main/bots/bot-chat-tree-base.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 241-243
+src/main/daemon/history/storage/terminal-history-metadata.atomic.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-54
+src/main/acp/shared-server/acp-shared-server-account-retirement.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 175-183
+src/main/acp/acp-dialects/opencode-dialect.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 21,71
+mobile/src/tasks/item-detail/mobile-tasks-item-mapping.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 2,32,39-42,46-49,51-54,132-134,136,138-139,142,144-146,149-156,173,179,181,184,187,189-191,204,210-258
+mobile/src/host-screen/identity/updates/HostServerUpdateRows.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 29,376
+mobile/src/home/home-wsl-host-agents.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 4-6,75-78,113-138,143-144,147,155-157,159
+  s_c44b7d49eb0d82::t_376f870b5c9344 158
+docs/site/content/docs/model/secrets-and-environment.mdx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 8-12
+mobile/src/source-control/review/creation/hosted-review-create-failure-text.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-38
+src/main/acp/acp-dialects/provider-usage-limit-ending.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-19
+src/main/acp/timeline/acp-opencode-background-shells.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 452-477
+mobile/src/session/native-chat/transcript/projection/mobile-native-chat-render-data.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 80,82
+mobile/src/session/native-chat/agent-session/agent-session-write-notice-copy.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 178-181
+src/cli/browser/browser-cookie.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 11,14-15,17-18,27-38,54-58
+  s_c44b7d49eb0d82::t_5db54bc37a6b92 59
+config/scripts/locale-catalog/locale-plural-forms.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 6,15-17
+mobile/src/components/controls/MobileSegmentedControl.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 23,132,134
+src/cli/discovery/root-help-text-secondary.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 48
+src/main/claude/configuration/claude-sideload-policy.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-360
+mobile/src/agents/test-support/large-agent-list-fixture.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-124
+src/main/ai-vault-search/storage/session-search-claude-synthetic-reply-repair.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-49
+cloud/apps/push/package.json
+  s_c44b7d49eb0d82::t_ba974b8a08c122 11,15
+src/main/ai-vault-search/query/session-search-engine.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 12,306-309
+src/main/acp/session/acp-hermes-steering.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-141
+mobile/src/i18n/locales/fr.json
+  s_c44b7d49eb0d82::t_ba974b8a08c122 640,642-652,757,1592-1594,1609-1631,2317-2342,2569-2616,3048-3049,3089,3111-3119,4085,4646-4648,4651-4652,4654-4655,4877-4882,4957-4962,5513,5517-5552,5555-5557,5562-5566,5568,5570-5571,5573-5584,5587,5595-5597,5711-5714,5749-5753,5758-5774,6349-6350,6413-6435,6754,6819-6831,7052-7055,7074-7076,7101-7138,7208-7209,7339-7341,7951-7960,9944,10057-10106
+mobile/src/worktree/execution-hosts/server-route-rpc-client.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-89
+mobile/package.json
+  s_c44b7d49eb0d82::t_ba974b8a08c122 100-101,106-107
+src/main/ai-vault-search/scope/session-search-scope-resolution.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 4-7,38-50,102-108,129-156
+  s_c44b7d49eb0d82::t_e9cad25ffee640 157-158
+src/main/agent-cli-update/agent-cli-auto-update.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-4,9,13-14,16,32,35,40-41,43-51,53,58,60-64,71-72,74,84-86,91-93,96-102,106-109,115,120,125,131-134,137-139,149,153,156,158-159,162,169-175,179-180,185,204-205,209,214-216,218-219,251-263,265,268,271-273,278-286,293-296,300,302-306
+mobile/src/bots/connectors/connect-host-trip-host-copy.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-46
+config/workspace-record-read-baseline.txt
+  s_c44b7d49eb0d82::t_ba974b8a08c122 16
+mobile/src/session/native-chat/composer/attachments/MobileNativeChatComposerAttachments.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-2,51-112,116,124-125,136-147,149-150,155,157,159,172-182,224,226-227,229
+mobile/src/bots/bot-group-items-dictation-host.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-45
+mobile/src/browser/page-interaction/browser-touch-fling.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-83
+src/cli/runtime/serve/updates/serve-orcad-cutover.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 2,4,22,26-28,57,59-61,63,65-72,75-80,92,94-95,102-109,129-138,144-151,158,167,192,285-286,325,327,365,368,381,394-395,415,434,444-499
+  s_c44b7d49eb0d82::t_41f18f1b18f08d 500
+src/cli/orchestration/workers/worker-start-agent-view.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-27
+src/main/antigravity/native-credential-slot.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-231
+src/main/bots/bot-finished-chat-close.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 61-62
+  s_c44b7d49eb0d82::t_258eefb50afc11 58-60
+  s_c44b7d49eb0d82::t_1dab2ba7514adb 63-65
+src/main/acp/acp-dialects/copilot-dialect.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-201
+src/cli/runtime/connection/relayed-wsl-route-id.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-16
+src/cli/orchestration/identity/agent-server-route.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 4,82-88
+config/scripts/static-analysis/ratchets/runtime-lifecycle/check-main-blocking-helper-ratchet.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 5-8,25,27,31
+src/main/antigravity/agy-login-change-watch.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-2,5,20-23,34,36-40,44-49,53-81,97-99,102-116,118-119,141,182,184-186,189,195,302,626-861
+src/main/antigravity/native-windows-token-decode.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 17,214-219,226-230,264-265
+mobile/src/session/native-chat/input/prompts/use-mobile-native-chat-ask-answers.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 44
+  s_c44b7d49eb0d82::t_3038228d9552c9 41-43
+  s_c44b7d49eb0d82::t_c8d211d03a0651 45-47
+src/main/claude-accounts/selection/claude-system-default-sign-in.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-170
+config/scripts/workflow/source-routing/pr-code-change-scope.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 224-230,233-238,449,465-474,479-482,484,487,490
+mobile/src/session/tabs/MobileSessionTabMark.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 4,9,14,17-19
+src/cli/output/cli-error.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 15,22-23,77-83
+src/main/ai-vault/runtime-hosts/runtime-session-search-call.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 3-8,16-27
+src/main/browser/guest-lifecycle/input/browser-streamed-clipboard-rpc.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-135
+src/main/claude/relay/claude-kept-agent-connection.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 56-58
+src/main/acp/session/acp-structured-session-close-verdict.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 433-435,726-779
+config/scripts/static-analysis/process-boundaries/main-blocking-import-graph.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 241-257
+mobile/src/terminal/document/native-terminal-html.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1,4-8,25,35-39,42,46
+src/main/claude-accounts/profiles/setup/claude-profile-settings.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 4,21-25,54-138
+src/main/claude/structured/launch/claude-structured-provider-fallback.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 6,111
+docs/readme/README.zh-CN.md
+  s_c44b7d49eb0d82::t_ba974b8a08c122 247
+config/scripts/workflow/source-routing/pr-e2e-source-routing.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 8,11-12,24-120,124-136,146-148,171-190,227-232
+src/main/automations/launch/automation-terminal-reuse.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 13-20,114-115,152,160-200
+src/main/bots/bot-controller-store.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 202-216
+src/main/antigravity/native-credential-backend.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1,5,85-190
+  s_c44b7d49eb0d82::t_b28fae53367f22 191-193
+mobile/src/home/home-wsl-host-agents.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 4-8,10-11,224-276
+  s_c44b7d49eb0d82::t_fcc6ac1008460b 277-278
+src/main/ai-vault-search/storage/session-search-schema.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 124-127,146-150,156-163
+config/scripts/static-analysis/ratchet-runner/run-ratchets.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1,7,42-77,79,83,96,110
+mobile/src/agents/presentation/AgentStateDot.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 44-53,55,60-61,65,75,78-85,96,100,106-107,118-119,129,136,142,146,151-157,167,170,175,177-184
+cloud/apps/relay-edge/package.json
+  s_c44b7d49eb0d82::t_ba974b8a08c122 8-9
+src/main/agent-hooks/first-work/first-work-branch-rename.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 27,48-49,152,224-225,239,248-258,265-277
+src/cli/windows/tab-window-move-command.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-158
+src/main/bots/shared-with-me/shared-bot-mine-apply.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-386
+mobile/src/host-screen/identity/updates/HostOrcaUpdateSheet.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 42,101-105,144-146,215-218
+  s_c44b7d49eb0d82::t_29dc4baf2dbb1b 219
+src/main/acp/launch/acp-session-meta.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-51
+mobile/src/session/native-chat/input/prompts/MobilePairedServerAsk.web.test.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 9,16-17,20
+mobile/src/files/media/mobile-media-segment-probe.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-232
+src/main/codex/structured/catalog/codex-at-rest-skills-probe.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-125
+src/main/agent-hooks/first-work/first-work-stopped-distro-before-git.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 77-78
+mobile/src/session/native-chat/transcript/messages/MobileNativeChatPullRequestEventLine.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 50
+src/main/core-desktop/desktop-core-shutdown.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1,61
+mobile/src/session/MobileSessionTitleBlock.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 9,148,151,161
+mobile/src/bots/connectors/MobileGoogleReadinessGroup.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 23,149-153
+src/main/acp/timeline/acp-tool-background-handoff.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 11-18,20,57,91-101,106-110,116-125,129-133,136-137,236-237,239-240,264,292-293,320-324
+src/main/acp/turns/acp-compact-dispatch.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 30-33,37-41,43-48,63
+src/main/browser/cookies/imports/import-cookie-file.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 3,40
+src/main/crash-reporting/process-exits/process-gone-recorder.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 44,232,236
+mobile/src/session/tabs/MobileSessionTabRenameModal.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 6,40
+src/main/claude/structured/mcp-skills/claude-mcp-skill-session.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 114,135
+mobile/src/session/native-chat/transcript/MobileNativeChatDivider.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 4,9,15,20,43,58-59,63,67,69,75-76,79,90,106
+mobile/src/session/native-chat/input/session-options/use-mobile-native-chat-session-options.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 225,236-241,247-249,258,314,317-318
+src/main/connector-cloud/connector-slack-text.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 32,54,59-60,66-67,69,77,91,101,104,109,115,122-123
+mobile/src/i18n/locales/zh-Hant.json
+  s_c44b7d49eb0d82::t_ba974b8a08c122 632,634-644,747,1542-1544,1559-1581,2253-2274,2500-2547,2969-2970,3010,3031-3039,3958,4518-4520,4523-4524,4526-4527,4745-4750,4822-4827,5441-5444,5553-5556,5591-5595,5600-5616,6183-6184,6245-6267,6579,6646-6658,6927-6965,7034-7035,7168-7170,7776-7785,9733,9850-9899
+config/electron-builder.config.cjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 481
+config/ast-grep/rules/no-side-effect-in-optional-hmr-call.yml
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-41
+src/main/acp/protocol/acp-session-runtime.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 209-217
+mobile/src/files/attachments/MobileChatAttachmentDocumentPreview.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-316
+mobile/src/session/native-chat/input/session-options/use-mobile-native-chat-model-discovery.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1,5-6,13-134,171-200,202,207-227,230-236,238-239
+mobile/src/files/media/MobileFileMediaPreview.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 23-26,29-33,48,59-60,95-102,106,111-211,217,246,253-254,270,273,281-290
+  s_c44b7d49eb0d82::t_101c9ea78470d1 291-292
+config/build-plugins/worker-thread-entry-names.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 7
+mobile/src/session/native-chat/transcript/message-content/MobileNativeChatAnswerProse.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 6,37
+src/main/artifacts/artifact-cloud-request.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1,42
+config/scripts/static-analysis/ratchets/runtime-lifecycle/check-main-blocking-api-ratchet.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 9-12,68,79-84
+  s_101f3acc816162::t_e856d7a0598873 85
+src/main/acp/acp-dialects/opencode-child-sessions.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 44-46
+src/main/browser/network/execution-routes/paired-runtime-browser-network-transport.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 7,17,33-41,45-49,124-132,253-257,268-273
+mobile/src/session/native-chat/transcript/message-content/MobileNativeChatLongPressContent.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 4-6,17-18
+src/main/bots/bot-group-turn-body.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 80-88
+src/main/antigravity/agy-non-google-auth.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 305-306
+src/main/bots/bot-memory-tidy-up.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-220
+src/main/antigravity/agy-launch-credential-authority.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 3-4,15,136-140,171-172
+src/cli/output/cli-error-explanations.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-26
+src/cli/tab-reference/copied-tab-reference.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 36
+mobile/src/source-control/review/creation/mobile-hosted-review-service.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 9-11,195,203
+  s_c44b7d49eb0d82::t_c27b67d242aa78 8
+mobile/src/bots/use-mobile-bot-group-transcript.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 140-145
+src/main/bots/bot-group-page-budget.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-102
+src/main/codex/structured/background-work/codex-subagent-effort.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-310
+src/main/browser/agent-browser/commands/agent-browser-viewport.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-2,9-15
+  s_c44b7d49eb0d82::t_579ae4273c0364 16
+src/main/agent-hooks/first-work/first-work-rename-recheck.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 9-10,13,16-17,40,57,62-63,65,85-128
+src/main/core-desktop/renderer-shutdown-checkpoint-service.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1,7-8,14-17,21-33,49-61,64,80,82-85,102-103,106-107,110-144,146-149,151,154,156-194,196-201,203-210,212-228,231-232
+src/main/acp/turns/acp-turn-dispatch-contract.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 30,46-47
+mobile/src/session/native-chat/host-copy-fixed-sentences.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-58
+src/main/antigravity/native-credential-slot.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-103
+src/main/core-desktop/renderer-shutdown-main-stage.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-124
+src/main/antigravity/antigravity-chat-sign-in.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 4,6-7,13-31,75-77,81-172
+config/scripts/ci/layout-owner/check-wire-samples-with-release.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 6,12-25,32,60-79
+mobile/src/session/native-chat/input/session-options/mobile-native-chat-session-option-labels.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 13-14,127-134,137
+src/main/acp/turns/acp-structured-turns.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 28,42,46-50,178,259-267,273-277,285
+src/main/browser/downloads/browser-server-download-copy-relayed.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-216
+mobile/src/bots/use-mobile-bot-group-dictation.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-8,36-37,47-48,104-105,107-110,112-113,115-136,139,147-161,180-184,189
+src/main/ai-vault/scan-service/session-scanner-service-spawn.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 7,85,106-118
+mobile/src/home/bots/use-home-new-group.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 15,31-38,65,98
+config/scripts/static-analysis/ratchets/runtime-lifecycle/check-main-sync-fs-ratchet.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 5-8,74-75,79,81,85-89
+src/main/acp/turns/acp-structured-turn-flight.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 71,73
+config/scripts/static-analysis/ratchets/renderer-state/check-direct-link-open-ratchet.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 3-6,39-44
+mobile/src/session/native-chat/transcript/turn-state/use-mobile-native-chat-turn-disclosure.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 170-181
+src/main/acp/shared-server/acp-shared-server-types.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 31,70
+src/main/claude/claude-stream-json-connection.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 83-84,316-317
+  s_c44b7d49eb0d82::t_7a72be8f7778c2 318
+src/main/codex/structured/session-lifecycle/codex-structured-session-adapter.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 21,36,163,179
+src/main/browser/agent-browser/commands/agent-browser-bridge-navigation.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 58,82-144
+  s_c44b7d49eb0d82::t_15516e841da9e6 145
+electron.vite.config.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 2,12,57-60,184,237-239
+mobile/src/session/native-chat/mcp/MobileNativeChatMcpPanel.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 30,342-344
+mobile/src/tasks/item-detail/use-mobile-tasks-detail-comment-renderers.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 71,75-77,153,160
+src/main/codex/trust/grants/codex-trust-grant-ledger.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-51
+src/main/agent-hooks/server/testing/server-hook-path-trim.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 55-56
+src/cli/orchestration/workers/worker-start-agent-view.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-2,107-109
+mobile/src/bots/MobileBotWhoCanAskPicker.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 5,39,85
+src/main/codex/structured/launch/codex-structured-launch-args.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 23-27
+config/scripts/static-analysis/ratchets/runtime-lifecycle/check-recurring-timer-ratchet.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 5-8,134-139
+mobile/src/terminal/terminal-webview-html/document-markup.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-65
+mobile/src/session/native-chat/transcript/messages/mobile-native-chat-message-props.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 44-45
+mobile/src/worktree/execution-hosts/relay-hosts-feed.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 24-25,30-33,47-48,56,83-90,100-104,239-244,247-248
+src/main/agent-cli-update/agent-cli-receipt-history.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-86
+config/scripts/locale-catalog/locale-brand-mistranslations.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 162-166
+mobile/src/browser/page-interaction/browser-touch-fling.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-114
+src/cli/dispatch/remote-selection-scope.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 2-5,16-17,23
+mobile/src/session/native-chat/MobileNativeChatView.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 294
+mobile/src/session/native-chat/input/prompts/MobileNativeChatPermission.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-12,15-17,29-34,36-37,44,46-49,51,58,70,83-84,87-100,108,118-238,243,245-249,251-252,265-300,302-303,305-314,318-319,333-341,364-368,370-371,373,375-383,388-395
+src/main/acp/timeline/acp-timeline-translator.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 119
+src/main/ai-vault/scanners/codex/codex-session-root-dedup.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 11,14,19
+src/main/bots/bot-group-ended-turn-persistence.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 128-187
+mobile/src/diagnostics/connection-diagnostics-analysis.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 2,8,16-23,32-35,37-44,49,55-64,70-71,74-77,82-94,98,104-113,124-136,140-147,151-160,164-183,187-196,200-209,212-221,224-225,231-232,302,306-308
+src/main/claude/structured/launch/claude-structured-launch-flags.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 32,121
+config/scripts/static-analysis/ratchets/renderer-state/check-repo-host-read-ratchet.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 4-7,53-58
+mobile/src/session/native-chat/composer/mobile-native-chat-composer-props.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 13,50-51
+mobile/src/files/preview/MobileFilePreviewBody.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 93,98,100
+src/main/acp/timeline/acp-tool-timeline.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 264-265,267-269,271,278
+src/main/bots/team-share/bot-invite-email.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 3,24
+cloud/packages/push-contract/package.json
+  s_c44b7d49eb0d82::t_ba974b8a08c122 41,43
+src/cli/runtime/commands/cli-lifecycle-handlers.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 16-17,89-139,212
+src/main/acp/session/children/acp-structured-child.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 50-51
+src/main/claude/configuration/claude-sideload-policy.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-312
+mobile/src/files/explorer/MobileFileExplorerPanel.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 3,10,13,23,26-37,56,77-78,82,125-138,160-167,173,178,183-193,238,252-261,271,275-279,285,287,339-353,377-378,380
+mobile/src/session/native-chat/input/queued-messages/MobileQueuedCardHeader.test.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 7,70-105,109
+  s_c44b7d49eb0d82::t_52fc9ca2b06d7a 106-108
+  s_c44b7d49eb0d82::t_bec1d28d6fcf54 110
+src/main/antigravity/agy-login-change-watch.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 16,44,66-79,81-82,89-101,106,108,112-114,126,134-146,155,168,231-233,246,297,302-305,328-330,332-336,354,357
+src/main/agent-hooks/first-work/first-work-generation-environment-backoff.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 76-77
+mobile/src/agents/MobileAgentSectionList.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-339
+src/main/codex/structured/background-work/codex-subagent-effort.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-144
+src/main/agent-cli-update/agent-cli-schedule.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-100
+config/scripts/static-analysis/process-boundaries/check-process-host-imports.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 62-70
+src/main/connector-cloud/connector-discord-places.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 8,70
+src/main/connector-cloud/connector-prompt-publications.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 25-32,36,39,43-44,47
+src/main/browser/guest-lifecycle/manager/window-page-rows.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 69
+src/cli/skills/bundled-skill-guides.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 895,901,903,917
+mobile/src/tasks/task-list/mobile-task-row.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 14,66,69,73,81,96,103,107-113
+mobile/src/tasks/item-detail/mobile-tasks-item-mapping.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-101
+mobile/src/agents/presentation/AgentRelativeTime.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-32
+src/cli/hosts/relayed-wsl-refusal.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-47
+config/build-plugins/main-entry-post-banner.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 25
+src/main/codex/structured/session-lifecycle/codex-structured-session-start.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 21,282-284
+src/main/antigravity/antigravity-chat-naming-home.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 11,87-89
+mobile/src/session/native-chat/transcript/projection/use-mobile-native-chat-row-props.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 28-29
+mobile/src/bots/MobileBotPanel.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 6,30,103,126-128,234-235,270,288,300,319
+mobile/src/bots/sharing/MobileBotShareOverview.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 31,309-311
+mobile/src/agents/presentation/AgentSpinner.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 117
+mobile/src/host-screen/identity/updates/host-orca-update-ordering.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 8,13,144-240
+src/main/acp/session/start/acp-structured-handshake.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 23,293
+src/cli/runtime/connection/relayed-wsl-route.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-62
+src/main/agent-cli-update/agent-cli-auto-update-attempts.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1,38,45-46,63,100,110,132,155-156,160,197-198,233-234,238,242-244,255,259-266,270-272,308-311,314-317
+src/main/acp/session/acp-child-relay-open-work.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 23-24,35,38-44,71-72,89,91-96,103,108-127,169-175
+  s_c44b7d49eb0d82::t_97ca5aec958c81 176
+src/main/codex/structured/launch/codex-structured-launch-args.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 36
+src/main/acp/session/start/acp-session-reopen-failure.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 307,310-315,321
+mobile/src/host-screen/identity/updates/host-orca-update-failure-copy.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-51
+src/main/acp/session/acp-tool-free-run.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 22-23,42,47-49,57-65,67
+cloud/apps/relay-fence-broker/package.json
+  s_c44b7d49eb0d82::t_ba974b8a08c122 11,13
+src/main/amp/managed-plugin-install-status.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 5,16-20
+src/main/browser/guest-lifecycle/input/browser-streamed-clipboard-capture.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-346
+src/main/ai-vault-search/storage/session-search-antigravity-context-repair.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-61
+mobile/src/session/native-chat/agent-session/use-mobile-structured-agent-session.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 13-14,291
+src/main/acp/session/start/acp-unpooled-login-tracker.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 16,31,37,41-43,56-62,73-76,79-81
+src/main/agent-cli-update/desktop-receipt-storage.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-58
+src/main/browser/backends/offscreen-browser-backend.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 29,116
+src/main/antigravity/agy-quota-group.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 10,119
+src/main/claude-accounts/service.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 8,114,117-121,136-141,148,177,187,214,222,319
+src/main/acp/acp-dialects/dsh-dialect.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 105
+src/main/antigravity/agy-direct-login-revision.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 2,18-21,33-34,116,129-135
+  s_c44b7d49eb0d82::t_442aeb85009fe2 136-137
+mobile/src/i18n/locales/en.json
+  s_c44b7d49eb0d82::t_ba974b8a08c122 85-90,290,339,360-368,806-853,2061-2082,3454,3616-3617,3654-3655,3657,3876-3881,3954,3956-3966,4076,5030-5032,5047-5069,5549-5552,5647-5650,6203-6206,6214-6230,6303,6370-6392,9166,9230-9242,9511-9549,9583-9593,9634-9638,9745,9863-9912
+src/main/bots/bot-preamble.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 114-118
+config/tsconfig.tc.web.json
+  s_c44b7d49eb0d82::t_ba974b8a08c122 113-119,124-125,127-146
+mobile/src/browser/page-interaction/browser-wheel-batcher.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 2-7,25-26,34,39,42,51-54,89-96,101-102,110,113,118-123,128-141,143,164-165
+src/main/agent-hooks/tool-events/agent-tool-call-reader.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 141-147
+src/main/browser/cdp/input/offscreen-frame-pointer-route.performance.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 3,132-196
+  s_c44b7d49eb0d82::t_b86a626f88a65a 197
+mobile/src/session/tabs/mobile-session-tab-stop.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-72
+mobile/src/files/media/mobile-media-range-cache.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-408
+src/cli/runtime/serve/updates/serve-orcad-update-controller.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-259
+mobile/src/diagnostics/connection-diagnostics-relay-dial.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-105
+mobile/src/i18n/locales/ru.json
+  s_c44b7d49eb0d82::t_ba974b8a08c122 642,644-654,744,1638-1640,1655-1677,2349-2378,2634-2681,3123-3124,3164,3187-3195,4198,4770-4772,4775-4778,5005-5010,5088-5093,5646,5650-5685,5688-5690,5695-5699,5701,5703-5704,5706-5717,5720,5728-5730,5865-5868,6408-6412,6417-6433,6511-6512,6577-6599,6923,6967,6978,6983,6988-7000,7269-7307,7430-7432,8037-8046,10015-10016,10148,10260-10309
+src/main/acp/shared-server/acp-shared-server-close-and-login.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 427
+src/main/codex/structured/acquisition/codex-reattach-account.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-119
+mobile/src/bots/MobileBotGroupItems.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 11,63-64,80,89,357-359,381,392-393,408
+mobile/src/session/native-chat/transcript/bot-cards/mobile-bot-card-operations.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 134-135
+mobile/src/files/explorer/use-mobile-file-explorer-uploads.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1
+src/main/acp/acp-dialects/cursor-dialect.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 160-161,192-193,197-200
+src/main/acp/options/acp-session-slash-command.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 5-11
+src/main/connector-cloud/connector-diagnostics.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-13
+mobile/src/tasks/project-board/mobile-tasks-project-comments.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 99,105,135,138
+docs/site/content/docs/cli/reference.mdx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 70-71
+src/main/antigravity/antigravity-chat-auth-settings.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 30,56-67,69-79
+src/cli/files/file-change-entries.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-82
+mobile/src/automations/automation-list-search.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-95
+src/main/ai-vault/scan-service/session-scanner-service-entry.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 173,179-183,263
+mobile/src/settings/settings-menu-screen.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 3,6,42-45
+mobile/src/tasks/item-detail/mobile-tasks-item-comments.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 3,11,13-15,18-20,23-25,28,30,33,35,38,41,43,46-69,76-82,104,113-116,119-121,123
+src/main/ai-vault/session-scanner.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 28-35,38-41,48-54,59,62-79,99-140,144-149,167-211,268,279-287,290,297-302
+  s_c44b7d49eb0d82::t_cd607c7eff3b79 303
+mobile/src/session/tabs/mobile-session-sidebar-scroll.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-23
+mobile/src/i18n/locales/ja.json
+  s_c44b7d49eb0d82::t_ba974b8a08c122 632,634-644,747,1542-1544,1559-1581,2253-2274,2500-2547,2969-2970,3010,3031-3039,3958,4518-4520,4523-4527,4745-4750,4822-4827,5360,5364-5399,5402-5404,5409-5413,5415,5417-5418,5420-5431,5434,5442-5444,5553-5556,5829-5833,5838-5854,6183-6184,6245-6267,6579,6646-6658,6847,6928-6965,7034-7035,7163-7165,7764-7773,9733,9850-9899
+config/scripts/performance/fleet-gate/fleet-gate-app-ready.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 6,41
+mobile/src/accounts/sign-in/host-account-sign-in-operations.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 11,38-39,99-101
+mobile/src/worktree/execution-hosts/server-route-rpc-client.test.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-157
+src/cli/workspaces/worktree-activate.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 6,37
+mobile/src/session/native-chat/input/prompts/MobileNativeChatPermissionDeclineWords.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 2,11,20,77-112,114-123,135,137,139,142-151,160-163,168
+mobile/src/files/explorer/file-tree.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 219,228-231,239-240
+mobile/src/session/native-chat/transcript/tool-results/MobileNativeChatToolRun.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 57,187-188,251
+src/cli/windows/window-commands.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-102
+src/main/acp/process/acp-relay-work-markers.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 128-130
+src/main/ai-vault-search/indexing/session-search-codex-root-copies.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-130
+src/main/ai-vault/scan-paging/unlimited-session-index.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-282
+mobile/src/bots/items/MobileBotItemActivityIcon.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 29
+src/main/agent-cli-update/agent-cli-auto-update-admission.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 41
+mobile/src/browser/page-interaction/use-mobile-browser-page-prompts.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 2,4,6,26,70,72,74-76,99-106
+  s_c44b7d49eb0d82::t_99a7c6b5e52ddb 107-108
+mobile/src/session/native-chat/transcript/turn-state/mobile-native-chat-reply-actions.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-32
+src/main/acp/launch/acp-structured-launch-resolution.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 45
+src/main/ai-vault/scan-service/session-scanner-service-partial-stream.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1,4,20,29,34
+config/scripts/locale-catalog/locale-screen-cursor-exemptions.test.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-13
+mobile/src/host-screen/identity/updates/host-orca-update-recheck.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-97
+mobile/src/session/native-chat/agent-session/agent-session-failure-copy.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 182-186
+src/main/agent-hooks/server/server-listeners.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 234-238,241-243
+mobile/src/session/tabs/mobile-session-sidebar-scroll.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-44
+src/main/ai-vault/scanners/orca-journal/session-scanner-orca-journal.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 42-46
+mobile/src/components/markdown/mobile-markdown-chat-ramp.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 6-8,10,20,28,31-32
+src/cli/runtime/serve/updates/serve-orcad-cutover-settlement.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-2,17-18,24,31-66
+mobile/src/files/media/mobile-media-preview-cache.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 10-17
+mobile/src/session/native-chat/transcript/messages/MobileNativeChatBotItemAskPreview.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 13,43,50,99,106-108
+mobile/src/source-control/git/use-mobile-git-requests.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 10,62-66
+mobile/src/agents/agent-list-model.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 10-15,35,48-49,56-57,89,103-104,106-107
+src/main/agent-hooks/first-work/first-work-companion-branch-rename.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-103
+src/main/crash-reporting/breadcrumbs/durable-crash-breadcrumb.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 22,36,48-49,54,64
+src/main/browser/guest-lifecycle/input/browser-streamed-clipboard-arming.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-200
+src/main/ai-vault/scanners/kimi/session-scanner-kimi-parser.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 22,67,71
+src/cli/terminals/codex-command-classification.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 58-59,64-71
+src/main/ai-vault/parsing/session-scanner-candidate-parse.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 24,41-46,59-60,123-124,164,203-204,210-219,241-244,246
+mobile/src/agents/agent-list-rows.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 91-98,101-103,192-204,206,208-211
+mobile/src/bots/MobileBotPanelHeader.test.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-285
+src/main/ai-vault-search/scope/session-search-scope-paths.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 15,23-24,30-51
+src/main/browser/extensions/tabs-and-windows/browser-extension-unloaded-pages.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1,4,12-14
+  s_c44b7d49eb0d82::t_3668e2ca072d92 15-16
+src/main/core-desktop/desktop-core-composition.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1,37,208-215,249,271-273
+src/main/bots/team-share/teammate-pty-id-minting.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 8,48,55
+mobile/src/session/native-chat/transcript/agent-messages/MobileNativeChatAgentMessageCard.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 33,46,219,224,354
+mobile/src/bots/items/MobileBotItemLinks.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 136-137
+mobile/src/tasks/screen/mobile-tasks-filter-selection.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 137-146,243-245,273-275,277
+  s_c44b7d49eb0d82::t_fb55b80e4271d9 276
+mobile/src/bots/MobileBotPanelHeader.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 3,28,67,109-110
+mobile/src/home/use-mobile-home-data.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 101
+src/main/acp/acp-dialects/devin-rate-limit.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 40-42
+mobile/src/session/native-chat/visual/MobileNativeChatVisual.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 161-169,181-184,207
+src/main/browser/guest-lifecycle/manager/registration/browser-manager-registration.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 21,270-282
+  s_c44b7d49eb0d82::t_7dac9036cb0c3e 283-284
+src/main/acp/options/acp-new-session-model.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 136-141,145-160
+config/scripts/typecheck/project-execution/typecheck-host-memory-lease-store.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-420
+mobile/src/session/mobile-session-command-dock-shown.test.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-376
+.github/workflows/e2e.yml
+  s_c44b7d49eb0d82::t_ba974b8a08c122 41-42,44-45,76-77,79-80,152,323,326-327,332,334-335,337-354,356-368,370,373,375,377,381-382,386-387,390-391,394-463,469
+mobile/src/diagnostics/connection-diagnostics-report.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 11,18-22,43-52
+src/main/codex/structured/catalog/codex-skill-list.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 12
+mobile/src/files/attachments/MobileChatAttachmentFilePreview.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1,23-27,36-37,47,49-50,54-55,58,63-65,108-116,124,127-241,250-251,277-280,282-291,295,298,345,359-367
+mobile/src/bots/items/MobileBotItemReplyQuote.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 6,59
+src/main/agent-hooks/first-work/first-work-branch-rename-deps.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1,10-11,25-27
+src/cli/runtime/connection/terminal-prompt-mutation-recovery.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 19,21-22
+src/main/browser/downloads/browser-server-download-copy.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 13,60-63,81,95,178,293
+src/main/acp/acp-dialects/omp-rate-limit.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-212
+src/main/ai-vault/parse-cache/session-scanner-parse-cache.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 58-59,65-67,71,76-77,80-83,85-94,122-124,127-129,141,161,224,260
+mobile/src/settings/default-agent-view-card.test.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-53
+src/main/connector-cloud/local-connector-host-rpc.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-115
+mobile/packages/expo-two-way-audio/package.json
+  s_c44b7d49eb0d82::t_ba974b8a08c122 33
+src/main/acp/timeline/acp-session-update.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 70,177,252
+mobile/src/files/media/mobile-media-range-cache.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-190
+mobile/src/session/native-chat/input/prompts/mobile-native-chat-approval-say.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-41
+mobile/src/session/native-chat/transcript/ingestion/mobile-native-chat-stream-frame.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 6,72,74-76,90
+mobile/src/session/native-chat/composer/attachments/use-mobile-composer-image-preview.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-104
+src/main/browser/cdp/screencast/browser-screencast-stream.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 53
+mobile/src/session/native-chat/transcript/turn-state/mobile-native-chat-live-line-placement.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 4-5,15-18,28-51,56,58-61
+src/main/daemon/executable-host/macos/macos-daemon-launchd.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 42,243,280
+mobile/src/bots/connectors/google-host-copy-text.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-85
+mobile/src/session/native-chat/input/prompts/MobileNativeChatAsk.styles.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 73-78,140,143-144
+config/.bun-version
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1
+src/cli/specs/index.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 52,104-105
+src/main/amp/hook-service.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 25,54-62
+  s_c44b7d49eb0d82::t_ad71a384bb1686 63-64
+src/main/codex/app-server/codex-app-server-session.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 44-45,50,158-160,223-224,258
+mobile/src/session/tabs/use-mobile-session-tab-summaries.test.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-139
+mobile/src/host-screen/identity/updates/HostUpdatesSection.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 42,74-75,214,239
+src/main/codex-cli/command.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 6,57-66,72-77,83-88
+config/scripts/static-analysis/ratchets/react-compiler/check-react-compiler-compat-ratchet.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 4,8-9,51-52,136-138,142-145,147-149,153,157,165-168,170-172,176,180,190-191,244-288,293,302-322,459-462
+src/main/cursor/hook-service.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 36,56-58,182,240,243
+mobile/src/session/native-chat/input/prompts/mobile-native-chat-permission.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-5,7,14-69
+mobile/src/session/native-chat/transcript/message-content/MobileNativeChatProse.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 137-138
+config/scripts/localization/source-extraction/verify-localization-extraction.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 126-127,135-148,198-206,209
+src/cli/runtime/launch.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1,34-35,37-40,48,157,159-173,177,180-181,184,194-196,198,201,204,206-208
+src/cli/windows/open-target-matchers.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-188
+mobile/src/tasks/screen-state/task-queries.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 203-207,215-217
+src/main/browser/document-preview/doc-preview-ranged-read.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 11,28,66-71,73,82,96,111-112,119-120,207-208,214-215
+src/main/agent-hooks/tool-events/agent-tool-call-reader.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 204-232
+mobile/src/settings/default-agent-view-card.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-55
+mobile/src/i18n/locales/pt.json
+  s_c44b7d49eb0d82::t_ba974b8a08c122 640,642-652,756,1592-1594,1609-1631,2291-2316,2569-2616,3048-3049,3089,3111-3119,4083,4646-4648,4651-4652,4654,4877-4882,4957-4962,5513,5517-5552,5555-5557,5562-5566,5568,5570-5571,5573-5584,5587,5595-5597,5711-5714,6246-6250,6255-6271,6349-6350,6413-6435,6753,6798,6819-6831,7052-7055,7074-7076,7101-7138,7208-7209,7339-7341,7951-7960,9945,10057-10106
+src/main/antigravity/native-credential-codec.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 98-99,116,128-129,147-148,153-156,169-170
+config/build-plugins/dark-build-marker.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-18
+mobile/src/session/native-chat/transcript/notices/native-chat-notice-line-text.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 37-44
+src/main/acp/session/start/acp-turns-dialect-deps.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-32
+src/main/antigravity/antigravity-acp-runtime-probe.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 12,56-57
+.github/workflows/backfill-bun-aot-runtime.yml
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-129
+config/scripts/workflow/source-routing/pr-e2e-source-routing.test.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-182
+cloud/apps/relay-ingress/package.json
+  s_c44b7d49eb0d82::t_ba974b8a08c122 10,14
+config/scripts/desktop-build/output-contracts/production-test-seam-symbols.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 7,40-42,45-47,82,88
+mobile/app.json
+  s_c44b7d49eb0d82::t_ba974b8a08c122 5,94
+.github/pull_request_template.md
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-2,81
+mobile/src/session/native-chat/transcript/messages/MobileNativeChatLiveLine.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 19-20,73,105-109
+mobile/src/session/tabs/MobileSessionTabStopConfirm.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 7,9-14
+mobile/src/theme/mobile-theme.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 52,79,183,301-305,307-315,317-318,320-321,323-324,327-328,330-334,339-341
+src/main/acp/turns/acp-side-channel-compaction.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-187
+src/main/acp/session/start/acp-session-not-restored-row.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-27
+src/main/browser/document-preview/doc-preview-grant-registry.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 27-29,57,72-73
+src/main/connector-cloud/local-connector-host-startup-recovery.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-734
+src/cli/agents/agent-conversations.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 55
+src/main/antigravity/native-credential-codec.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 3-28
+cloud/pnpm-workspace.yaml
+  s_c44b7d49eb0d82::t_ba974b8a08c122 6-15,20
+src/cli/workspace-selection/caller-host-worktree-selection.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 65-67
+mobile/src/source-control/conflicts/use-mobile-conflict-runners.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 5,93
+config/build-plugins/main-chunk-budget-guard.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 117,122-126,134-135
+mobile/src/session/native-chat/transcript/messages/MobileBotUpdateGroupRow.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 27-28,91
+config/patches/xterm-src/@xterm__xterm@6.1.0-beta.340.src.patch
+  s_c44b7d49eb0d82::t_ba974b8a08c122 197,286,362-364,387-393,509,617,652,663,799,863,913,1072-1074,1201-1202,1204-1206,1216,1260,1262,1282-1290,1295,1297-1310,1314,1322-1323,1325,1328-1331,1334,1336-1337,1357-1367,1417-1420,1422,1427,1429,1441-1445,1450-1455,1458-1476,1486-1489,1496-1502,1687,1690,1701,1729,1748,1751-1753,1760-1762,1765-1772,1785
+src/main/ai-vault-search/indexing/session-search-pass.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 108-112,147
+mobile/src/bots/items/MobileBotItemCommentBox.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 8-16,157-160,273
+src/cli/windows/open-new-window-target.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-271
+src/cli/files/file-open-call.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 24-27
+config/scripts/orcad-distribution/server-bundle/orcad-internal-remote-probes.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 58,61,78,132,138
+src/main/agent-hooks/server/combined-agent-status-entries.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 31-37
+mobile/src/bots/items/MobileBotItemAskCard.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 32,197,199-200,202-208,211-214,217,283-287
+config/build-plugins/main-build-entry-points.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 44
+src/main/ai-vault/scanners/antigravity/antigravity-transcript-candidates.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 7,35-38,43,50
+src/main/claude-accounts/selection/claude-system-default-sign-in.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-254
+src/main/agent-hooks/first-work/first-work-companion-branch-rename.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-212
+mobile/src/bots/MobileConnectorSourceIcon.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 35-36,48,135-137
+src/main/artifacts/artifact-cloud-request.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-19
+src/main/agent-cli-update/agent-cli-update-timeout.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 25,145-164
+  s_c44b7d49eb0d82::t_fcca91ec42db25 165-167
+src/main/antigravity/antigravity-orca-host-prompt.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-24
+src/main/connector-cloud/connector-event-requests.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-53
+mobile/src/tasks/task-list/use-mobile-tasks-task-list-loading.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 5-8,58-82,84,114-115,119-128,140,144-165,170-178,198-199,215-218,248,259-260,267,271,301,312,317-329,332-333,337-347
+config/scripts/static-analysis/process-boundaries/check-compat-boundary-imports.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 56
+src/main/acp/turns/acp-structured-turn-settlement.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 7-11,176-178
+src/main/acp/turns/acp-prompt-content.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 25-26,266-282,294
+mobile/src/session/native-chat/input/queued-messages/MobileQueuedCardHeader.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1,10,44-47,50,63
+config/scripts/static-analysis/process-boundaries/check-legacy-relay-fence-ratchet.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 4-7,36,39,53,56
+src/main/acp/acp-dialects/antigravity-quota-notice.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 92-95
+  s_c44b7d49eb0d82::t_7ede6daee7b4b0 90-91
+mobile/src/session/native-chat/composer/commands/mobile-structured-composer-command.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 32,198
+mobile/src/tasks/screen-state/use-mobile-tasks-route-and-item-state.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 108-113,257-258
+mobile/src/bots/sharing/use-host-orca-sign-in.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-30
+src/main/codex-accounts/account-management/codex-account-selection.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 219-220,288-289,292
+docs/site/content/docs/editing/monaco.mdx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 36-44
+mobile/src/host-screen/sidebar-feed/host-sidebar-feed-sections.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 56-57
+mobile/src/files/explorer/use-mobile-file-explorer-actions.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 53,57,94-95,102-105,107
+mobile/src/source-control/review/creation/hosted-review-reply-schema.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 30-31
+src/main/acp/timeline/acp-agent-turns.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 97-98,103,106-107,118,130,137,139,154
+mobile/src/session/native-chat/transcript/messages/mobile-native-chat-message-styles.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 5,12,41-42,44-46,58,61-62,126-131
+mobile/src/worktree/execution-hosts/workspace-server.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 2,4-5,36,40-43
+mobile/src/session/native-chat/input/prompts/MobileNativeChatAskOtherInput.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-185
+mobile/src/accounts/sign-in/MobileHostAccountSignInSheet.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 21,159
+src/main/claude-accounts/selection/claude-account-selection.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 28,264-265,273-274,277-278
+mobile/src/files/session-documents/mobile-file-syntax.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 33-37
+src/main/browser/extensions/tabs-and-windows/browser-extension-page-owner.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-37
+src/main/connector-cloud/connector-prompt-wire-ids.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-206
+mobile/src/bots/items/MobileBotItemCommentAttachments.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 27,269,273,282-288,309,335-336,341-342,345,347
+src/main/browser/document-preview/doc-preview-terminal-file-reader.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 11,14-15,40-41,52,66-67,71-76,87
+mobile/src/i18n/locales/tr.json
+  s_c44b7d49eb0d82::t_ba974b8a08c122 626,628-638,735,1546-1548,1563-1585,2233-2254,2504-2551,2973-2974,3014,3035-3043,3948,4522-4524,4527-4528,4530,4749-4754,4826-4831,5348,5352-5387,5390-5392,5397-5401,5403,5405-5406,5408-5419,5422,5430-5432,5557-5560,6084-6088,6093-6109,6187-6188,6249-6271,6585,6629,6645,6650-6662,6931-6969,7691-7693,8276-8285,9630-9631,9742,9854-9903
+mobile/src/host-descriptors/host-descriptor-recorder.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 14
+mobile/src/session/native-chat/transcript/notices/MobileNativeChatNoticeRow.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 19,43,103,195,197,199,201
+src/main/codex/structured/acquisition/codex-structured-session-acquire.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1,3,133,258-264,268,285-286
+mobile/src/files/media/mobile-file-media-download.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 29,38,47,56,122-123,179-180,280
+mobile/src/files/media/mobile-progressive-media-source.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-309
+src/cli/cli-main.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 151-152
+src/main/ai-vault-search/storage/session-search-claude-harness-title-repair.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-68
+src/main/ai-vault/scanners/orca-journal/session-scanner-orca-journal-antigravity-slots.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-271
+src/main/acp/shared-server/acp-shared-server.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 37-38,117-119
+src/main/claude/configuration/claude-managed-settings-file.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-23,30-38
+src/cli/runtime/serve/updates/serve-orcad-activation.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 33-34,59,61,102,109,122,124-129,133-137,185,187-191,198-202,208-212,262
+src/main/auggie/auggie-acp-launch-spec.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 8-12,14-15,18,20-25
+src/main/claude/structured/claude-structured-session-state.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 374-375
+src/main/acp/timeline/acp-turn-failures.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 80,83-85,91-99
+src/main/automations/observation/runtime-chat-run-observer.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 9,55,116,180
+src/main/core-desktop/desktop-core-deferred-maintenance.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 144-178
+mobile/src/tasks/repositories/hosted-repo-selection.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 21-31
+src/main/browser/document-preview/doc-preview-grant-owners.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-50
+mobile/src/bots/connectors/connect-host-trip.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 27-28,55-57,109-113,180-182
+src/main/browser/guest-lifecycle/prompts/browser-streamed-clipboard-bridge.performance.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-397
+config/scripts/plugin-authoring/rpc-catalog/generate-rpc-params-catalog.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 100
+src/main/antigravity/native-credential-backend.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 4,27-36,51,58,60,62-63,68-69,99-120,122-152,155-190,197-212,215,218-220,222,233-237,240-255,259-296
+src/main/browser/network/tunnels/browser-network-tunnel-connection-credit.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 56-59,74-78,80,82,111-112,191-192,195
+src/main/antigravity/agy-stranded-login.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-269
+mobile/src/bots/connectors/mobile-slack-copy.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 5,83-89,122
+src/main/bots/team-share/teammate-terminal-restart-adoption.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 103-108
+src/main/ai-vault/scan-paging/unlimited-session-index.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-342
+src/main/agent-hooks/first-work/first-work-rename-fence.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 19-22
+src/main/acp/launch/acp-session-meta.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 30-44,63,65
+mobile/src/files/attachments/mobile-chat-attachment-document-read.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-106
+mobile/src/terminal/terminal-webview-html/document-markup.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1,4-17,21-24,32-33,36-49
+src/cli/output/runtime-refusal-explanation.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-29
+docs/site/content/docs/agents/native-chat.mdx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 62-63,108
+src/main/automations/dispatch/automation-restart-catch-up.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 80
+mobile/src/i18n/locales/ko.json
+  s_c44b7d49eb0d82::t_ba974b8a08c122 80,91,117,144,266,270,275,346,782,808,878,976-988,1031,1037,1085,1176,1246,1274,1295,1300-1301,1311,1358-1359,1365,1387,1398-1400,1417,1542-1544,1559-1581,1751,1755-1756,1769,1805,1874,1922-1923,1970,1985,2248-2269,2293,2295,2500-2547,2574-2576,2647,2699-2700,2703,2764,2818,2835,2839,2871,2873,2886-2887,2889,2912,2919,2922-2924,2960,2963-2966,2968-2970,3010,3031-3039,3066,3100,3236,3246,3273,3313,3377-3381,3384,3394,3396,3431,3462,3475,3479-3480,3519-3520,3522,3535-3536,3594,3629,3672-3674,3677,3683-3684,3688,3692-3694,3696,3699,3703,3754-3755,3836-3839,3916,3934,3956,3964,4057,4116-4117,4173-4174,4199,4378,4413,4441-4442,4529-4530,4751-4756,4828-4833,4878,4881,4885,4924,4993,5001,5008-5009,5036-5038,5041,5050,5089,5132,5134,5179,5204,5210,5225,5339,5366,5370-5405,5408-5410,5415-5419,5421,5423-5424,5426-5437,5440,5446-5450,5467,5559-5562,5570-5572,5595-5598,5606-5622,5690,5756,5760,5828,6053,6118,6184,6225,6228,6230-6231,6233-6234,6237,6239,6251-6273,6377,6464,6470-6471,6520,6522,6527,6530-6531,6587,6604,6652-6664,6768,6772,6791-6792,6806,6811,6828,6832-6834,6837,6885-6888,6892,6907-6909,6932,6934-6971,7040-7041,7186-7188,7190,7192-7194,7196,7198,7201,7595,7612-7613,7631,7643-7645,7696,7753,8251-8260,8742,8794,8804,8827,8868,8966,8988,9023-9024,9028,9030,9202,9212,9243,9268,9286,9311,9345,9678-9681,9733,9850-9899
+src/main/acp/session/acp-structured-session-adapter.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 16,180-181,183,232-233,235,240,242,276,281-283,300-306,343-344
+src/main/browser/guest-lifecycle/manager/browser-manager-visibility.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 19-22,80-83,152-155
+mobile/src/session/native-chat/transcript/bot-cards/MobileBotMemoryUpdatedRow.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 58
+mobile/src/session/native-chat/input/prompts/MobileNativeChatAsk.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 47,76-77,99,110,114,116-118,136-137,175,211,235,238,273-285,306,337,357,367,374,378-381,383-390,404,424
+mobile/src/session/native-chat/transcript/projection/mobile-native-chat-render-data.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-52
+src/main/browser/cookies/sources/firefox-profiles-ini.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 42,350-385
+src/main/codex/trust/grants/codex-trust-grant-ledger.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1,4,70-71,78,105,107
+src/cli/runtime/connection/relayed-wsl-route.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-246
+src/main/bots/bot-group-runtime.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 17,97-117,231-233,250,254-264,273,280-281,325-326
+src/main/ai-vault-search/indexing/session-search-index-pass.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 10-12,19,34-35,75-80,187,194-240
+  s_c44b7d49eb0d82::t_d1101e7a96a7e6 9
+src/cli/dispatch/handler-group-manifest.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 268-278
+src/main/ai-vault/parse-cache/session-parse-cache-schema.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 78-80
+mobile/src/components/composer-input/MessageBox.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1,44-47,65-66,70,77,96-99,106,117,122,126-142
+mobile/src/session/tabs/mobile-tab-close-selection.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-18
+mobile/src/session/native-chat/composer/dictation/use-mobile-native-chat-composer-dictation.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 14-26,51
+src/main/bots/bot-memory-tidy-up.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 21,30,261,264-266,269-271
+mobile/src/source-control/panel/MobileSourceControlNextStepBar.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 319,352
+src/main/bots/bot-handoff-end-settlement.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-520
+src/main/bots/team-share/teammate-workspace-view.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 255
+src/main/codex-accounts/account-management/runtime-selection.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 13-16,18,30
+src/cli/hosts/execution-host-flag-relayed.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-24
+src/main/cursor/hook-script.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 144-148,151
+.github/workflows/node-server-tests.yml
+  s_c44b7d49eb0d82::t_ba974b8a08c122 541
+src/main/claude/structured/claude-prompt-suggestion-readers.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-37
+src/cli/runtime/connection/relayed-wsl-idle-wake.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-218
+src/main/connector-cloud/bots-cloud-client.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 64-77
+mobile/src/browser/MobileBrowserPane.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 4-5,258
+src/cli/computer/computer-sidecar-exit-recovery.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-16
+.github/workflows/adhoc-mac-build.yml
+  s_c44b7d49eb0d82::t_ba974b8a08c122 418
+src/main/antigravity/antigravity-session-store.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 9,29-32,58-136,320,696-823
+src/main/daemon/endpoint/publication/daemon-endpoint-probe.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 2,18-26,28-29
+src/main/crash-reporting/breadcrumbs/durable-crash-breadcrumb.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-137
+src/main/browser/guest-lifecycle/browser-page-discard-reservation.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 9,91-95
+src/main/antigravity/antigravity-acp-launch-spec.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 45,202-203
+config/patches/xterm-src/@xterm__addon-webgl@0.20.0-beta.333.src.patch
+  s_c44b7d49eb0d82::t_ba974b8a08c122 35,64-103,119-131,202,213-222,253,266-279,288-318,355,365-377,392,395-405,414-421,424,432-434,463
+src/main/acp/timeline/acp-tool-background-handoff-fields.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-73
+mobile/src/source-control/commits/text-generation-host-failure-copy.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-26
+config/scripts/static-analysis/ratchets/renderer-state/check-layout-writer-ratchets.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 12,89,439-445
+src/main/agent-hooks/first-work/first-work-rename-runtime.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 140-152
+src/main/codex/structured/catalog/codex-at-rest-skills-probe-pools.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 6,13-14,22-23,87-105
+  s_c44b7d49eb0d82::t_8466cb8e15d364 106-107
+src/main/acp/shared-server/acp-shared-server-lease.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 62-64,121,143,205,208,249-252
+mobile/src/home/MobileHomeHostList.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 43
+mobile/src/host-screen/identity/updates/host-orca-update-operations.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 29-34,44-53,71-72
+mobile/src/bots/connectors/google-readiness-detail-code.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-36
+mobile/src/automations/automation-list-search.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-103
+src/main/bots/team-share/teammate-window-boundary.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 32-33,38-49,53-99
+src/main/acp/acp-dialects/dsh-dialect.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 53-56
+mobile/src/tasks/screen/mobile-tasks-filter-sections.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 22,28-29,209-234,243-247,267-281
+src/main/agent-cli-update/agent-cli-consent.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-196
+src/main/browser/extensions/actions/browser-extension-popup-request.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 9,50,52,78
+package.json
+  s_c44b7d49eb0d82::t_ba974b8a08c122 45,125,129,131-132,314,347,392
+.github/CONTRIBUTING.md
+  s_c44b7d49eb0d82::t_ba974b8a08c122 71-74
+mobile/src/components/list/ListRow.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 224-228
+mobile/src/agents/MobileAgentListRows.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 7,21,26,47,50,60,81,94,110,113,214,216-229,241,247,271,313,329,356
+docs/site/content/docs/model/multi-repo-projects.mdx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 6,17,19-21,23-25,32-34,41-43,46
+  s_101f3acc816162::t_43fcb56bdadf4f 47
+src/main/acp/launch/acp-account-binding.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 16-17
+src/main/browser/guest-lifecycle/prompts/browser-system-dialogs.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1,9-20,54-63,65-76,87,97,104
+mobile/src/session/native-chat/transcript/bot-cards/mobile-native-chat-bot-card-row.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 23
+src/main/connector-cloud/connector-event-wire.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 19,66
+config/scripts/static-analysis/ratchets/renderer-state/check-whole-workspace-map-walk-ratchet.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 4-6,46-51
+  s_101f3acc816162::t_cd56a3896f3c87 3
+config/build-plugins/main-chunk-entry-groups.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 12,66,78-79
+config/scripts/preflight/changed-checks/check-changed.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 214-226,359-372,374-377,383,490-491
+src/main/codex/structured/launch/codex-structured-launch-resolution.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 134-137,139,141-144,150-158
+  s_c44b7d49eb0d82::t_4bd3b26453926c 159-160
+config/docker/headless-serve-shutdown/run-appimage-desktop-startup-case.sh
+  s_c44b7d49eb0d82::t_ba974b8a08c122 226-228
+mobile/src/session/native-chat/transcript/MobileNativeChatBotRowNotes.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 13-19,24,32-33,37,42
+mobile/src/session/native-chat/transcript/viewport/mobile-native-chat-list-header.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 3,28,30,38-39,45-47,61,68-70,80-82
+src/cli/hosts/omitted-host-scope-selectors.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 9-12,31-33,42-44,47,65-66,70-81,115-118,123-126
+src/main/ai-vault/session-scanner-types.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 152-153
+src/main/antigravity/agy-unified-flag-watch.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-238
+mobile/src/files/explorer/mobile-file-explorer-name-sheet.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 5,38
+src/main/bots/bot-items-link-join.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 240-242
+src/main/antigravity/native-wsl-credentials.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 7,13-14,16-26,31-38,40,45,57-59,62,65-85,87,91-133,142,151,219,223,229-234
+src/cli/hosts/host-format.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 2,10-11,15-18,22-23,25-32,46-53
+config/scripts/build/mobile-web-app/mobile-web-app-chunk-grouping.test.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-58
+src/main/acp/acp-dialects/provider-reset-wait.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 3-4,22-23,33-42
+  s_c44b7d49eb0d82::t_ff851581e510c3 43
+config/patches/marked@17.0.6.patch
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-26
+mobile/src/session/native-chat/input/prompts/mobile-structured-agent-prompts.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 6-7,67-72,75-76,81-84,86-91,105-108
+src/main/codex/structured/background-work/codex-background-terminals.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 9,248-258
+  s_c44b7d49eb0d82::t_f1f452fb6aa56e 259
+src/cli/runtime/serve/updates/serve-orcad-cutover-recovery.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 2,6,29,55,58,226-255
+  s_c44b7d49eb0d82::t_0e1023592261a6 256-257
+src/main/bots/bot-session-tab-show.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 49-51,66-68
+mobile/src/worktree/execution-hosts/use-workspace-host-name.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-15
+src/cli/terminals/codex-command-classification.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-11
+src/main/claude/relay/claude-relay-spawn-stand-in.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-34
+mobile/src/session/tabs/use-mobile-session-tab-summaries.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 7,12-18,22-23,35-40
+src/cli/output/runtime-refusal-explanation.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-54
+src/main/acp/process/acp-structured-connection.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 62,75-76
+src/main/automations/launch/automation-terminal-reuse.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 11-12,52-65,177-183
+  s_c44b7d49eb0d82::t_f43bd85a55aa7d 184
+mobile/src/files/media/mobile-file-media-range-source.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-197
+mobile/src/automations/automation-run-presentation.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1,3,35-65
+  s_c44b7d49eb0d82::t_88e0ba20695c38 66
+src/main/browser/cookies/sources/firefox-profiles-ini.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 265-271,273-276,279,281-282
+mobile/src/bots/connectors/use-phone-bot-slack.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 23,33-37
+src/main/acp/acp-dialects/omp-dialect.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 8,186-187
+mobile/src/session/native-chat/transcript/notices/MobileNativeChatQuietNotice.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 4,7,43
+src/main/ai-vault/scanners/kimi/session-scanner-kimi-index-cache.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 7,12,19-20,51-52,67,86,96
+mobile/src/tasks/item-detail/mobile-tasks-item-detail-page.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 38,219,256,259,268
+src/main/claude/structured/launch/claude-structured-launch-resolution.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 27,77-78,222
+mobile/src/bots/connectors/bot-connector-account-operations.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 108-111
+src/main/connector-cloud/local-connector-host-lifecycle.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-347
+mobile/src/home/MobileHomeActiveAgents.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 69
+mobile/src/bots/connectors/MobileBotGoogleSignIn.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 13,27-32,36,39,99-100
+src/main/browser/guest-lifecycle/input/browser-streamed-clipboard-capture.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-254
+mobile/src/files/terminal-artifacts/mobile-terminal-artifact-grant-refresh.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 25,35-39,42,48-52
+mobile/src/browser/page-interaction/browser-pointer-controller.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 101,157-160
+mobile/src/session/tabs/MobileWorkerAutoCloseStrip.test.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-224
+src/main/automations/observation/automation-chat-run-observation.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 10-13,53,66,71,99-106,143-144,148-149
+src/main/codex/history/resume/codex-session-resume-home.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 5,137-139,142-144
+mobile/src/session/native-chat/host-copy-text.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-88
+mobile/src/source-control/mobile-source-control-styles.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 62-75
+src/main/acp/session/acp-session-ending.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 3-4,6-8,20-77
+  s_c44b7d49eb0d82::t_50106829a58802 78
+config/scripts/static-analysis/ratchets/renderer-state/check-worktree-id-composer-ratchet.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 3-6,43-48
+src/main/browser/document-preview/doc-preview-read-intent.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-28
+src/main/bots/team-share/teammate-emulator-stream.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 7,194-202,212-213,217
+src/main/antigravity/native-windows-credentials.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 17-27,29-34,110,130,145-158,161,182,187-195,197-230,235,239-247,251-311
+config/main-blocking-helper-baseline.txt
+  s_c44b7d49eb0d82::t_ba974b8a08c122 229,369,376,390,399,413,444,509,1236-1238,1414
+src/main/codex/history/resume/codex-session-resume-home.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 295-329
+mobile/src/session/native-chat/input/prompts/use-mobile-structured-permission.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-17
+src/main/antigravity/antigravity-discovery-home.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 7,588-622
+  s_c44b7d49eb0d82::t_46e4cbdd89915d 623
+mobile/src/browser/page-interaction/mobile-browser-streamed-clipboard.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-89
+src/main/antigravity/google-userinfo-identity.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 4,26
+src/main/codebuddy/codebuddy-acp-launch-spec.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 8-12,15,19-37
+mobile/src/session/native-chat/transcript/messages/MobileNativeChatMessage.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 159-160,194,272,291-293,297,358
+src/cli/browser/browser-cookie.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 96-98,100-103
+src/main/claude-accounts/profiles/setup/claude-profile-settings.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 10,12-62,64,68-76,81-82,87-107,109,111-139,141,162-166,191
+src/main/antigravity/antigravity-agy-orca-home.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 5,214-219
+mobile/src/browser/page-interaction/browser-pointer-controller.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1,435-565
+  s_c44b7d49eb0d82::t_aab7f7e98ac7d2 566
+mobile/src/session/native-chat/transcript/message-actions/MobileNativeChatMessageActionsSheet.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 94,115,120,123-138,149-168,195-211,213
+cloud/scripts/typecheck.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-97
+mobile/src/bots/use-mobile-bot-group-composer.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 77-78
+src/main/bots/team-share/teammate-agent-status-window.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 9,11,14-18,56,60,85-110,123-127
+src/main/ai-vault/scanners/orca-journal/session-scanner-orca-journal-seed.test-fixture.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-127
+src/main/agent-cli-update/agent-cli-own-install.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 11,13,76,78,81-87
+mobile/src/accounts/usage/usage-window-rows.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 4,82
+src/main/browser/agent-browser/commands/agent-browser-bridge-mouse-commands.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1,26-30,40-41,60-62,64,89,101-102,129-130,156,190,198-199,202,251-253,287-289,297-299,308-310,320-322
+src/main/backend/backend-runtime-host.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 30,218,254
+src/main/automations/automation-trigger-runs.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 64-68,75
+src/main/codex-accounts/login/codex-login-session.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 7,65,68-69,94,271-272
+config/scripts/locale-catalog/locale-ko-particles.test.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 6-7,9,27-37
+  s_101f3acc816162::t_c55df3e965707c 38
+mobile/src/source-control/git/mobile-generated-pr-fields-codes.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-76
+src/cli/runtime/serve/updates/serve-orcad-activation.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 95-100
+src/cli/files/file-open-path.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 40-41
+src/cli/google/google-files.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 134,149-150
+src/main/ai-vault/scanners/kimi/session-scanner-kimi-paths.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 68,71,74-76,78,81,84,87-88,95,100,112,123-124,143,146
+src/main/agent-cli-update/agent-cli-auto-update-busy.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 13-14,47-53,68-73
+src/main/antigravity/agy-stranded-login.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-251
+src/main/codex/app-server/codex-app-server-connection-types.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 12,93
+src/main/codex/app-server/codex-app-server-connection.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 116,240
+mobile/src/session/tabs/MobileSessionTabStopConfirm.test.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-160
+mobile/src/bots/connectors/MobileBotGoogleConnect.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 23-25,147,149-151
+mobile/src/terminal/document/terminal-web-document-mount.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 10-14,103-111,114,122,228-230,234-235
+mobile/src/session/native-chat/input/prompts/MobileNativeChatPromptCardTitle.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 26-27,31,33-36,46-48,50,74,84,206-207
+  s_c44b7d49eb0d82::t_0c39f2af36b89c 208
+config/raw-tab-list-read-baseline.txt
+  s_c44b7d49eb0d82::t_ba974b8a08c122 14,25,59
+config/scripts/localization/catalog-validation/localization-surfaces.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 20-47,93-97,159-160
+src/main/backend/shared-runtime-construction.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 134
+src/main/bots/bot-import-sources.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 53-54
+src/main/bots/shared-with-me/shared-bot-host-store.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 188-191,204-205,274,278,291-303,305-306,308-318,320-326,369-376,379
+mobile/src/i18n/locales/zh.json
+  s_c44b7d49eb0d82::t_ba974b8a08c122 632,634-644,747,1542-1544,1559-1581,2253-2274,2500-2547,2969-2970,3030-3039,3957,4518-4520,4523-4524,4526-4527,4745-4750,4822-4827,5360,5364-5399,5402-5404,5409-5413,5415,5417-5418,5420-5431,5434,5442-5444,5553-5556,5702,5829-5833,5838-5854,6183-6184,6245-6267,6580,6646-6658,6847,6928-6965,7095-7097,7730-7739,9610-9611,9709,9850-9899
+src/main/acp/acp-dialects/omp-rate-limit.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-113
+src/main/codex/app-server/shared-servers/codex-shared-server-problem-facts.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 10,115-117,145-172,199-201
+mobile/src/home/tabs/MobileHomeAgentsTab.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-3,7,10-16,19-21,29,33,36-37,46-50,66,81-82,84-92,94,108-109,112,116-123,125-144,146-156,158-188,192,226-227,304-326,330
+mobile/src/mcp-servers/MobileMcpWorkspacesPage.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 9,27,104-124
+src/main/bots/shared-with-me/shared-bot-mine-apply.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 4,70-73,75-78,82,89-92,94
+mobile/src/agents/agent-list-window.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-350
+mobile/src/session/native-chat/transcript/message-content/MobileNativeChatAnswerProse.test.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 22
+mobile/src/session/native-chat/input/tasks/MobileNativeChatWorkerDock.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 37,259,273,295-297,302-308
+src/main/daemon/history/storage/terminal-history-metadata.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1,3,92-93,99,122-123
+src/main/agent-cli-update/agent-cli-auto-update-offer.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-43
+mobile/src/source-control/git/mobile-git-host-copy-codes.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-77
+src/main/backend/shared-runtime-construction.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 82
+mobile/src/session/native-chat/transcript/messages/MobileNativeChatTurnStatus.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 25-26,87,89-90,98,123-127,134,153-154,165-170
+mobile/src/session/tabs/mobile-session-path-title.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-17
+src/main/connector-cloud/connector-event-requests.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 11,58-62,76-89
+  s_c44b7d49eb0d82::t_5d71c7f7953f5e 90
+src/main/claude/cli-capabilities/claude-cli-flag-support.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 48,144-145,320-331
+src/main/browser/guest-lifecycle/prompts/browser-javascript-dialogs.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 11,132
+cloud/package.json
+  s_c44b7d49eb0d82::t_ba974b8a08c122 17-18
+mobile/src/session/tabs/mobile-session-tab-rows.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 25,36-37,146-149
+src/cli/runtime/serve/supervision/serve-supervisor-brake.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 52
+mobile/src/components/composer-input/composer-input-styles.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 119,146-164
+config/scripts/preflight/changed-checks/check-changed-selection.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 188,212,234
+mobile/src/files/explorer/mobile-file-explorer-directory-cache.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-99
+src/main/acp/transport/acp-errors.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 131-144
+mobile/src/diagnostics/connection-diagnostics-analysis.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-107
+src/cli/discovery/help.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 38-52
+  s_c44b7d49eb0d82::t_88376fe7f43c13 53-54
+src/main/browser/agent-browser/commands/agent-browser-bridge-pointer-commands.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 26-30,46,54,72-75,93-96,204-205,217,241-242,255
+docs/site/content/docs/browser/overview.mdx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 56-58
+mobile/src/host-screen/identity/updates/host-orca-update-transport.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 8-9,102,105
+mobile/src/bots/connectors/bot-slack-operations.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 2-3,57-68
+  s_c44b7d49eb0d82::t_963bf6978e504a 69
+config/scripts/locale-catalog/locale-search-keyword-overrides.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 200-202
+mobile/src/source-control/commits/text-generation-failure-copy.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 9,262-263
+mobile/src/session/native-chat/composer/attachments/MobileNativeChatComposerAttachments.test.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 2-4,10-11,15-32,70-73,79-119,142-143,145-150,324-532
+mobile/src/session/native-chat/input/prompts/MobileNativeChatStructuredAsk.test.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 39-44
+cloud/apps/relay/package.json
+  s_c44b7d49eb0d82::t_ba974b8a08c122 15
+mobile/src/session/tabs/MobileSessionTabsButton.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 27,75,81-82
+src/cli/runtime/serve/updates/serve-orcad-update-controller.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-253
+src/main/claude/claude-cli-conversations.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 44-50,52-55
+src/main/claude/structured/launch/claude-structured-spawn-options.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 33-34,83-84,122
+mobile/src/session/tabs/MobileSessionSidebar.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1,5,9-10,36,40-43,75,109,117-132,135-137,140-144,147-160,162-164,167-185,191-192,211,264-273,276
+src/main/codex/structured/background-work/codex-background-task-tracker.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 185-199
+src/main/claude/structured/claude-prompt-suggestion-launch.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-60
+mobile/src/session/tabs/MobileSessionSidebarRow.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 167,175,227-228,234-235,237-238,240-241,243-260
+mobile/src/files/media/MobileMediaPlayback.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 7,9-22,24-31,34-38,42-43,45-49,52,62-80,91,93,96,105-115
+src/main/acp/acp-dialects/copilot-dialect.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 2-3,5-6,49-69,88
+src/main/codex/structured/background-work/codex-child-work-evidence.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 26,45,81,96-101,136,218-223,229,233,239
+mobile/src/files/explorer/mobile-file-explorer-row.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 55,89,102,115,135,168,210,247,262,297,311,324-325,338,351-352
+src/main/bots/team-share/teammate-share-removal.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 51
+src/main/browser/extensions/side-panel/browser-extension-side-panel-host.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 2,19-23,54,101-108,119
+src/cli/hosts/relayed-wsl-host-list.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-149
+cloud/apps/connector-wake/package.json
+  s_c44b7d49eb0d82::t_ba974b8a08c122 8-9
+config/scripts/static-analysis/process-boundaries/sqlite-call-use-collector.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 33-39
+mobile/src/agents/MobileAgentSectionList.performance.test.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-218
+mobile/src/session/native-chat/transcript/message-content/MobileNativeChatReasoningRow.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 21-22,95-99
+src/cli/runtime/serve/updates/testing/supervised-orcad-profile-fixture.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 3,169-170,182,222-279
+src/cli/output/cli-error.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-117
+docs/site/content/docs/remote-servers.mdx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 220
+mobile/src/session/tabs/MobileWorkerAutoCloseStrip.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 19,21,23-24,26,28-33,39-40
+mobile/src/automations/AutomationList.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 7-8,10,12,14-16,23,33-45,71-74,77-78,80-82,88-96,98,100-102,104,125-163
+  s_c44b7d49eb0d82::t_712f1dd67cc5b0 164
+mobile/src/tasks/item-detail/mobile-tasks-item-actions.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 25,59
+mobile/src/files/explorer/mobile-file-explorer-upload-queue.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 67,74,223
+src/cli/projects/repo-list-next-step.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-11
+mobile/src/bots/items/MobileBotItemsTab.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 361
+src/main/agent-cli-update/desktop-receipt-inbox.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-289
+src/main/browser/backends/offscreen-page-idle-freeing.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 11,211,219,234-235
+  s_c44b7d49eb0d82::t_60af7c80d80df6 236
+config/scripts/static-analysis/ratchets/renderer-state/check-person-workspace-key-check-ratchet.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 8,129-137,140-145
+src/main/acp/acp-dialects/acp-dialect.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 170-172,259-260,288-289,418-419
+mobile/src/session/native-chat/transcript/messages/MobileNativeChatResolutionReceipt.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 26-27,120,295,312,319
+mobile/src/session/native-chat/input/session-options/use-mobile-native-chat-session-option-controller.performance.test.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-189
+src/cli/files/file-open-path.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 55-56,81
+config/scripts/orcad-distribution/server-bundle/orcad-entry-build.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 85,134
+config/scripts/static-analysis/ratchets/native-chat/check-bot-card-field-reader-ratchet.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 6-9,169-174
+mobile/src/files/media/mobile-media-source-buffer.performance.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-147
+src/main/agent-cli-update/agent-cli-update-run.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1,24-27,68-69,274,292-293,295-296,380-381,389-390,395-411
+src/main/bots/bot-import-sources.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-36
+src/main/ai-vault/scan-paging/unlimited-session-record.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-94
+src/main/ai-vault/discovery/session-scanner-source-discovery.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 19-20,26,28,53-54,62-69,79-80,94-102,105,114
+src/main/antigravity/antigravity-session-store.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 13,17,131,190-191,226-234,255-260
+src/main/agent-cli-update/agent-cli-update-service.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 6-9,36,42,61,148-152,165-167,179,187-189,247-248,252-256,261,283,318
+  s_c44b7d49eb0d82::t_529b607c4de465 5
+src/main/ai-vault-search/indexing/session-search-read-decision.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 3,35-36
+mobile/src/home/MobileHomeBots.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 41
+src/main/connector-cloud/connector-host-install.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 21,203-223,237,239,269,271
+mobile/src/home/tabs/MobileHomeTabHeader.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-3,20
+.github/workflows/hourly-mac-build.yml
+  s_c44b7d49eb0d82::t_ba974b8a08c122 348
+src/cli/google/google-files-format.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 21,51,71
+mobile/src/components/code-presentation/MobileSourceCopyButton.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 2,23-24,169-172
+src/main/automations/launch/automation-chat-session-reuse.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-5,152-193
+  s_c44b7d49eb0d82::t_9f6b6e753dc9ad 194
+src/main/agent-cli-update/desktop-receipt-inbox.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-320
+src/main/antigravity/agy-discovery-home.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-2,22-33,106-111,141-160,166,169,171-176,178-180,183,185-188
+src/cli/browser/browser-profile.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 67-69
+src/cli/google/google-files-format.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 101-106
+  s_c44b7d49eb0d82::t_f07c780caa670b 100
+src/main/agent-cli-update/agent-cli-updater-output.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-8,32-62
+  s_c44b7d49eb0d82::t_735c501f0068d4 63
+src/cli/browser/browser-profile.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1,5-9,28-71
+src/main/bots/team-share/teammate-window-pty-delivery.test.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 35
+mobile/src/diagnostics/connection-diagnostics-screen.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 18,46,53
+src/main/claude/structured/claude-structured-session-adapter.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 49,61-63,120-121,130-131,133,245
+src/main/crash-reporting/process-exits/process-gone-minidump-attachment.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 2,41
+config/scripts/workflow/source-routing/pr-code-change-scope.test.mjs
+  s_c44b7d49eb0d82::t_ba974b8a08c122 11-30
+mobile/src/files/media/mobile-media-source-buffer.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-260
+mobile/src/session/native-chat/composer/dictation/use-mobile-native-chat-composer-dictation.test.tsx
+  s_c44b7d49eb0d82::t_ba974b8a08c122 1-70
+config/docker/headless-serve-shutdown/run-signal-case.sh
+  s_c44b7d49eb0d82::t_ba974b8a08c122 24-26,60,62,64-65
+src/cli/session-search/agent-session-search-format.ts
+  s_c44b7d49eb0d82::t_ba974b8a08c122 4,9-10,95-129,136,145-148,158
+.github/workflows/performance-contracts.yml
+  s_101f3acc816162::t_fec0be9f02ecd6 30,34-41,57,66
+.github/workflows/pr.yml
+  s_101f3acc816162::t_d75e7125a59cdf 20-23,56-59,163-174,858-861,1284-1287
+.gitignore
+  s_101f3acc816162::t_30b90146dfc3ad 66
+cloud/packages/connector-contract/package.json
+  s_101f3acc816162::t_c3c6b3df56bfc6 11,14
+cloud/packages/postgres-schema/package.json
+  s_101f3acc816162::t_0c24df8b7f0a3b 11,13
+cloud/pnpm-lock.yaml
+  s_101f3acc816162::t_4d7db541dfa0f6 181-186,912-975,1099-1150,1326-1331,1667-1671,2091-2126,2199-2222,2334-2348,2701-2711
+config/dark-build-switches.cjs
+  s_101f3acc816162::t_4175c4bec5d8b2 58
+config/focus-setting-read-baseline.txt
+  s_101f3acc816162::t_b7068d49c33fc6 118
+config/main-sync-fs-baseline.txt
+  s_101f3acc816162::t_0491a9e321c18a 135,169,234,483,495
+config/oxlint-plugins/app-store-action-keys.mjs
+  s_101f3acc816162::t_824e0f1eb58d11 129,137-139,202,209,226
+config/patches/@xterm__addon-webgl@0.20.0-beta.333.patch
+  s_101f3acc816162::t_71df6947040e23 2,9,12,20,40,59,94,123-162,178-190,261,272-281,312,325-338,347-377,414,424-436,451,454-464,473-480,483,491-493,522
+config/scripts/build/mobile-web-app/mobile-web-app-chunk-grouping.mjs
+  s_101f3acc816162::t_a2bfbdbdc0b966 29-33,38-39,41-51,59-60
+config/scripts/locale-catalog/locale-ko-key-overrides.json
+  s_101f3acc816162::t_1a1342006022c9 1893,2022,2691,2697,3357,3621,4071
+config/scripts/locale-catalog/locale-screen-cursor-exemptions.mjs
+  s_101f3acc816162::t_fa5e6192ae902e 4-5,7-14,27
+config/scripts/locale-catalog/locale-zh-value-overrides.mjs
+  s_101f3acc816162::t_d9a182b5303b37 244-262
+config/scripts/localization/source-extraction/audit-localization-coverage.mjs
+  s_101f3acc816162::t_3904171019c655 15,288-289,396-400
+config/scripts/localization/source-extraction/audit-localization-coverage.test.mjs
+  s_101f3acc816162::t_734438062c673b 205-270
+config/scripts/static-analysis/ratchets/source-budget/check-ts-nocheck-ratchet.mjs
+  s_101f3acc816162::t_1e554d28bba587 3-6,66,69
+config/whole-workspace-map-walk-baseline.txt
+  s_101f3acc816162::t_e767815683bd26 67,115
+docs/readme/README.uk.md
+  s_101f3acc816162::t_715ffdf3f3cc03 96,304,312,314
+docs/site/content/docs/browser/profiles.mdx
+  s_101f3acc816162::t_613c0907970a1d 24-26
+mobile/pnpm-lock.yaml
+  s_101f3acc816162::t_d117890a4eac66 407-408,410-411,425-426,428-429,2283-2284,2286-2287,2292-2293,2298-2299,2304-2305,2310-2311,2316-2317,2322-2323,2328-2329,2335-2336,2342-2343,2349-2350,2356-2357,2363-2364,2370-2371,2377-2378,2384-2385,2390-2391,2396-2397,2402-2403,2408-2409,2414-2415,2420-2421,2426-2427,2432-2433,2438-2439,2444-2445,2450-2451,2457-2458,2464-2465,2471-2472,2478-2479,2485-2486,2492-2493,2499-2500,2506-2507,2512-2513,2518-2519,2524-2525,2828-2829,2834-2835,2840-2841,2846-2847,2852-2853,2858-2859,2864-2865,2871-2872,2878-2879,2885-2886,2892-2893,2899-2900,2906-2907,2912-2913,2917-2918,2923-2924,3320-3321,3337-3338,5928-5929,6325-6326,6350-6351,6357,6865-6866,7211-7212,7467-7468,7484,7543-7544,7562-7563,7565-7567,9762,9764,9767,9770,9773,9776,9779,9782,9785,9788,9791,9794,9797,9800,9803,9806,9809,9812,9815,9818,9821,9824,9827,9830,9833,9836,9839,9842,9845,9848,9851,9854,9857,9860,9863,9866,9869,9872,9875,10200,10203,10206,10209,10212,10215,10218,10221,10224,10227,10230,10233,10236,10239,10241,10244,10247,10578,10581,10583,10585,10587,13461,14093,14097-14137,14615,14617,14620-14635,14998,15221,15226,15239,15242,15246,15250,15253
+src/renderer/src/components/native-chat/NativeChatStructuredSession.tsx
+  s_c44b7d49eb0d82::t_ff3b2f64cb81fe 91-95,163-164,254,258
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "957f5ca0ac9ee7552810e5124d3cbdadc2f0b9fc",
+  "prompts": {},
+  "sessions": {
+    "s_101f3acc816162": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a272c8-e1f0-74f3-b459-3cd53a64d17d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    },
+    "s_c44b7d49eb0d82": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27475-cfa1-7601-bef0-632b8af2c7e3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_54fb35c6daaa06": 1,
+    "t_ba974b8a08c122": 1
+  }
+}

@@ -1,0 +1,117 @@
+src/main/runtime/orchestration/mailbox/structured-mail/prewake-shadow.test.ts
+  s_ded3ab009caba6::t_280dce2754f872 10,83-87,89-94,98-105,110-123,177
+  s_ded3ab009caba6::t_0c4507fcf9efe2 160
+  s_ded3ab009caba6::t_912414d3a939e4 6,88
+  s_ded3ab009caba6::t_ac0af673dd089a 1-5,7-9,11-47,49-73,77-82,178
+  s_ded3ab009caba6::t_531b5a4ec68235 48,108
+  s_ded3ab009caba6::t_6c5a72737460b8 74-76
+  s_ded3ab009caba6::t_df34f99fa46f7b 95-97,106-107,109,124-159,161-176,179
+config/scripts/diagnostics/summarize-prewake-shadow.mjs
+  s_ded3ab009caba6::t_25bc7cd2fe93bc 106,127
+  s_ded3ab009caba6::t_0c4507fcf9efe2 14,35-37,39,47,52-64,66,82,84,86-96,102,110-111,116,118
+  s_ded3ab009caba6::t_21883284b2436a 1-7,11-13,15-34,38,40-41,49-50,65,67,69-70,72-81,83,97-101,103-105
+  s_ded3ab009caba6::t_e66e1e2b8b0a52 107-109,112-115,117,119-125
+  s_ded3ab009caba6::t_6c5a72737460b8 8-10,42-46,48,126
+  s_ded3ab009caba6::t_4bd372a98f3946 51,68,71,85
+src/main/runtime/orchestration/db/reader-worker/orchestration-reader-protocol.ts
+  s_ded3ab009caba6::t_0c4507fcf9efe2 23-28
+  s_ded3ab009caba6::t_531b5a4ec68235 1-2,22,29-30
+config/scripts/desktop-distribution/macos/build-private-mac.sh
+  s_ded3ab009caba6::t_6b2668fb1ae85c 11
+src/main/runtime/orchestration/mailbox/structured-pointer/structured-mail-card-admission.ts
+  s_ded3ab009caba6::t_5e076c781bf7c2 32,173,180-182,207,256
+  s_ded3ab009caba6::t_1f4dd5f751e384 174-179
+src/main/runtime/orchestration/mailbox/structured-mail/prewake-shadow-audit.ts
+  s_ded3ab009caba6::t_47ac46be359c2c 96,136
+  s_ded3ab009caba6::t_1f4dd5f751e384 25-30,62-69,81-93,135,138
+  s_ded3ab009caba6::t_4876b65f1c6506 1-7,9-24,31-38,40,42,44-51,53-59,61,70-80,94-95,97-116,129-134,139-140,153,156-157,159-160
+  s_ded3ab009caba6::t_531b5a4ec68235 8,60,117-128,137,141-152,154-155
+  s_ded3ab009caba6::t_a71db024587ae6 39,41,52,158
+  s_ded3ab009caba6::t_65db5416af59b3 43
+src/main/runtime/orchestration/db/reader-worker/orchestration-reader-entry.ts
+  s_ded3ab009caba6::t_531b5a4ec68235 4,76-77
+src/main/runtime/orchestration/mailbox/structured-mail/prewake-shadow-facts.ts
+  s_ded3ab009caba6::t_531b5a4ec68235 3,6,64,67-68,114,119,121-122,165,211-223,226-236,243-250
+  s_ded3ab009caba6::t_88dc310a0fca54 142-143
+  s_ded3ab009caba6::t_1f4dd5f751e384 30-32,38-39,43-47,49-60,63,65-66,69-72,74-78,80-82,85-87,89-94,96-98,104-108,110-112,120,124-133,137-141,144-146,149-152,158,160-164,167-168,170-172,175,177,194-198,202-210
+  s_ded3ab009caba6::t_cb790a0c6781e3 5,7-17,19-28,33-37,40-42,48,61-62,116-118,123,134-135,147-148,154-157,166,174,199-200,251
+  s_ded3ab009caba6::t_ac0af673dd089a 99-101
+  s_ded3ab009caba6::t_0c4507fcf9efe2 224-225,237-242
+  s_ded3ab009caba6::t_af0ad5e629460c 18
+  s_ded3ab009caba6::t_d60b460037da8b 1-2,4,79,83-84,102,159,176,178-193
+  s_0a09a6b14a1d74::t_72822e3b2eaf01 29,73,88,95,103,109,113,115,136,153,169,173,201
+src/main/runtime/orchestration/mailbox/structured-mail/prewake-shadow-policy.ts
+  s_ded3ab009caba6::t_3a6738a21e1669 1-34
+src/main/runtime/orchestration/db/reader-worker/orchestration-reader-client.ts
+  s_ded3ab009caba6::t_531b5a4ec68235 54-56
+config/scripts/diagnostics/prewake-shadow.md
+  s_824923001c9145::t_25ac39923fdc4f 1-61
+src/main/runtime/orchestration/mailbox/structured-mail/prewake-shadow-settled-mail.ts
+  s_47c61154aed469::t_c884bf3db10d8e 1-154
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6b70d87f2d02b0580154d530a1e9cde7b76515d2",
+  "prompts": {},
+  "sessions": {
+    "s_0a09a6b14a1d74": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26abd-0a18-77e1-9c02-18b03d1fcf9e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    },
+    "s_47c61154aed469": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26a06-cdd2-7ef3-a9a7-8be6668cea22",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    },
+    "s_824923001c9145": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26dcc-89af-7f91-9e94-d235c072b427",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    },
+    "s_ded3ab009caba6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a272a9-7148-7122-8030-2f8740c3fd64",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0c4507fcf9efe2": 1,
+    "t_1f4dd5f751e384": 1,
+    "t_21883284b2436a": 1,
+    "t_25bc7cd2fe93bc": 1,
+    "t_280dce2754f872": 1,
+    "t_3a6738a21e1669": 1,
+    "t_47ac46be359c2c": 1,
+    "t_4876b65f1c6506": 1,
+    "t_4bd372a98f3946": 1,
+    "t_531b5a4ec68235": 1,
+    "t_5e076c781bf7c2": 1,
+    "t_65db5416af59b3": 1,
+    "t_6b2668fb1ae85c": 1,
+    "t_6c5a72737460b8": 1,
+    "t_88dc310a0fca54": 1,
+    "t_912414d3a939e4": 1,
+    "t_a71db024587ae6": 1,
+    "t_ac0af673dd089a": 1,
+    "t_af0ad5e629460c": 1,
+    "t_cb790a0c6781e3": 1,
+    "t_d11be3c8dadabf": 1,
+    "t_d60b460037da8b": 1,
+    "t_df34f99fa46f7b": 1,
+    "t_e66e1e2b8b0a52": 1
+  }
+}

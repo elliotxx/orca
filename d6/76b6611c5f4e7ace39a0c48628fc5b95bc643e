@@ -1,0 +1,35 @@
+src/renderer/src/components/plugins/view/plugin-chat-workspace.ts
+  s_be364062834734::t_6596c4e8cefbc8 3-4,16,21-43,46-51
+src/renderer/src/components/plugins/view/plugin-view-chat-open.test.ts
+  s_be364062834734::t_50120327f9ec68 37,192-239
+  s_be364062834734::t_6596c4e8cefbc8 46,54
+  s_51db454b710b67::t_cebdc9be7814a4 240
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d676b6611c5f4e7ace39a0c48628fc5b95bc643e",
+  "prompts": {},
+  "sessions": {
+    "s_51db454b710b67": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27426-a623-7a90-97ff-88f896770730",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    },
+    "s_be364062834734": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a277b2-c681-7892-988e-a2cd05d82b21",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "elliotxx <951376975@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_50120327f9ec68": 1,
+    "t_6596c4e8cefbc8": 1
+  }
+}
